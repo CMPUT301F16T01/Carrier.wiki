@@ -1,16 +1,16 @@
-[1. Requests](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifciations#requests)
+[1. Requests](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifiations#requests)
 
-[2. Status](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifciations#status)
+[2. Status](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifiations#status)
 
-[3. User Profile](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifciations#user-profile)
+[3. User Profile](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifiations#user-profile)
 
-[4. Searching](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifciations#searching)
+[4. Searching](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifiations#searching)
 
-[5. Accepting](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifciations#accepting)
+[5. Accepting](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifiations#accepting)
 
-[6. Offline Behavior](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifciations#offline-behaviour)
+[6. Offline Behavior](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifiations#offline-behaviour)
 
-[7. Location](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifciations#location)
+[7. Location](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifiations#location)
 
 
 ## Requests
