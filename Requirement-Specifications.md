@@ -23,14 +23,21 @@ As a rider, I want to request rides between two locations.
 3. The user submits the request. 
 
 ##### Acceptance Criterion
-1. There is **at least** visual indication that the user has submitted a request. 
+1. There is _at least_ visual indication that the user has submitted a request. 
 
+---
 #### US 01.02.01
 As a rider, I want to see current requests I have open.
 
 ##### Test
- 
+1. The user opens a request for a ride.
+2. The user specifies a start and end location. 
+3. The user submits the request. 
+4. The user repeats 1-3 for a different start and end location.
+
 ##### Acceptance Criterion
+1. There should be a list (somewhere) showing the two requests the user created. 
+2. The user can confirm that the data entered for the request is the same as the displayed data.
 
 #### US 01.03.01
 As a rider, I want to be notified if my request is accepted.
