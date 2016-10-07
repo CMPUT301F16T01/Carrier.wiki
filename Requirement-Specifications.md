@@ -14,6 +14,7 @@
 
 
 ## Requests
+---
 #### US 01.01.01
 As a rider, I want to request rides between two locations.
 
@@ -39,12 +40,16 @@ As a rider, I want to see current requests I have open.
 1. There should be a list (somewhere) showing the two requests the user created. 
 2. The user can confirm that the data entered for the request is the same as the displayed data.
 
+---
+
 #### US 01.03.01
 As a rider, I want to be notified if my request is accepted.
 
 ##### Test
  
 ##### Acceptance Criterion
+
+---
 
 #### US 01.04.01
 As a rider, I want to cancel requests.
@@ -53,12 +58,16 @@ As a rider, I want to cancel requests.
  
 ##### Acceptance Criterion
 
+---
+
 #### US 01.05.01
 As a rider, I want to be able to phone or email the driver who accepted a request.
 
 ##### Test
  
 ##### Acceptance Criterion
+
+---
 
 #### US 01.06.01
 As a rider, I want an estimate of a fair fare to offer to drivers.
@@ -67,6 +76,8 @@ As a rider, I want an estimate of a fair fare to offer to drivers.
  
 ##### Acceptance Criterion
 
+---
+
 #### US 01.07.01
 As a rider, I want to confirm the completion of a request and enable payment.
 
@@ -74,12 +85,16 @@ As a rider, I want to confirm the completion of a request and enable payment.
  
 ##### Acceptance Criterion
 
+---
+
 #### US 01.08.01
 As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
 
 ##### Test
  
 ##### Acceptance Criterion
+
+---
 
 [Top](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications#)
 
