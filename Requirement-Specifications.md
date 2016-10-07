@@ -17,26 +17,62 @@
 #### US 01.01.01
 As a rider, I want to request rides between two locations.
 
+##### Test
+1. The user opens a request for a ride.
+2. The user specifies a start and end location. 
+3. The user submits the request. 
+
+##### Acceptance Criterion
+1. There is **at least** visual indication that the user has submitted a request. 
+
 #### US 01.02.01
 As a rider, I want to see current requests I have open.
+
+##### Test
+ 
+##### Acceptance Criterion
 
 #### US 01.03.01
 As a rider, I want to be notified if my request is accepted.
 
+##### Test
+ 
+##### Acceptance Criterion
+
 #### US 01.04.01
 As a rider, I want to cancel requests.
+
+##### Test
+ 
+##### Acceptance Criterion
 
 #### US 01.05.01
 As a rider, I want to be able to phone or email the driver who accepted a request.
 
+##### Test
+ 
+##### Acceptance Criterion
+
 #### US 01.06.01
 As a rider, I want an estimate of a fair fare to offer to drivers.
+
+##### Test
+ 
+##### Acceptance Criterion
 
 #### US 01.07.01
 As a rider, I want to confirm the completion of a request and enable payment.
 
+##### Test
+ 
+##### Acceptance Criterion
+
 #### US 01.08.01
 As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
+
+##### Test
+ 
+##### Acceptance Criterion
 
 [Top](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications#)
 
