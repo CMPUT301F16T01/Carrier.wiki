@@ -14,7 +14,6 @@
 
 
 ## Requests
----
 #### US 01.01.01
 As a rider, I want to request rides between two locations.
 
@@ -43,18 +42,19 @@ As a rider, I want to request rides between two locations.
 #### US 01.02.01
 As a rider, I want to see current requests I have open.
 
-| Use Case Name | |
+| Use Case Name | SeeOpenRequests |
 |---|---|
-| Description |  |
-| Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
-| Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
-| Exceptions | |
-| Constraints | |
-| Related | US xx.xx.xx |
+| Description | As a rider, I want to see current requests I have open. |
+| Actors | Rider |
+| Goal | Rider sees all current requests they have open.  |
+| Trigger | Rider chooses to see their Requests from their profile |
+| Preconditions | The user has requests open |
+| Post conditions | The rider sees a list of zero to many of their open requests |
+| Basic Flow | <ol><li>System displays list of open requests the user has.</li><li>item2</li></ol> |
+| Exceptions | &nbsp;&nbsp;1. If the user has no open requests<br>&nbsp;&nbsp;1.1. Display message in place of list informing rider that they have no open requests|
+| Constraints | Requests are user specific |
+| Extends | |
+| Related | US 01.02.01 |
 
 ##### Test
 1. The user opens a request for a ride.
