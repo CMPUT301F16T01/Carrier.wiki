@@ -94,22 +94,19 @@ As a rider, I want to be notified if my request is accepted.
 #### US 01.04.01
 As a rider, I want to cancel requests.
 
-| Use Case Name | |
+| #4 | |
 |---|---|
-| Description |  |
-| Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
-| Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
-| Exceptions | |
-| Constraints | |
-| Related | US xx.xx.xx |
-
-##### Test
- 
-##### Acceptance Criterion
+| Use Case Name | <b>RiderCancelRequests</b> |
+| Description | As a rider, I want to cancel requests. |
+| Actors | Rider |
+| Goal | Rider cancels a request they have open. |
+| Trigger | Rider chooses to cancel a request in their request list |
+| Preconditions | Rider has an open request |
+| Post conditions | Rider cancels the request they specified |
+| Basic Flow | <ol><li>System marks the request as cancelled</li></ol> |
+| Exceptions |  |
+| Constraints |  |
+| Related | US 01.04.01 |
 
 ---
 
@@ -138,22 +135,19 @@ As a rider, I want to be able to phone or email the driver who accepted a reques
 #### US 01.06.01
 As a rider, I want an estimate of a fair fare to offer to drivers.
 
-| Use Case Name | |
+| #6 | |
 |---|---|
-| Description |  |
-| Actors | |
-| Goal | |
-| Trigger | |
+| Use Case Name | <b>GetFareEstimate</b> |
+| Description | As a rider, I want an estimate of a fair fare to offer to drivers. |
+| Actors | Rider |
+| Goal | Rider sees a fair estimate for their request |
+| Trigger | Rider initializes a request between two locations |
 | Preconditions | |
-| Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
-| Exceptions | |
+| Post conditions | On success, a fare estimate is displayed for the request |
+| Basic Flow | <ol><li>The rider enters a start and end location for their request</li><li>the system shows an estimate for the request</li></ol> |
+| Exceptions | &nbsp;&nbsp;1. Start and end location are the same<br>&nbsp;&nbsp;1.1 System notifies user that the trip cannot be requested |
 | Constraints | |
-| Related | US xx.xx.xx |
-
-##### Test
- 
-##### Acceptance Criterion
+| Related | US 01.06.01 |
 
 ---
 
@@ -179,25 +173,19 @@ As a rider, I want to confirm the completion of a request and enable payment.
 
 ---
 
-#### US 01.08.01
-As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
-
-| Use Case Name | |
+| #8 | |
 |---|---|
-| Description |  |
-| Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
-| Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
+| Use Case Name | <b>RiderAcceptsDriver</b> |
+| Description | As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously. |
+| Actors | Rider, 1 or more drivers |
+| Goal | Rider accepts one driver's acceptance |
+| Trigger | Rider looks at a request of theirs with acceptance(s) |
+| Preconditions | Rider has a request with one or more acceptances from drivers |
+| Post conditions | Rider has a request with a driver they've chosen to fulfill the request |
+| Basic Flow | <ol><li>System displays the list of drivers and their information to the user</li><li>Rider chooses one the the drivers for the request</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related | US xx.xx.xx |
-
-##### Test
- 
-##### Acceptance Criterion
+| Related | US 01.08.01 |
 
 ---
 
