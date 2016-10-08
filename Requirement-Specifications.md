@@ -18,6 +18,18 @@
 #### US 01.01.01
 As a rider, I want to request rides between two locations.
 
+|Use Case Name| US xx.xx.xx |
+| Description |  |
+| Actors | |
+| Goal | |
+| Trigger | |
+| Preconditions | |
+| Post conditions | |
+| Basic Flow | |
+| Exceptions | |
+| Constraints | |
+| Related | |
+
 ##### Test
 1. The user opens a request for a ride.
 2. The user specifies a start and end location. 
