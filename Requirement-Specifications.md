@@ -1,16 +1,16 @@
-[1. Requests](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications#requests)
+[1. Requests](#requests)
 
-[2. Status](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications#status)
+[2. Status](#status)
 
-[3. User Profile](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications#user-profile)
+[3. User Profile](#user-profile)
 
-[4. Searching](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications#searching)
+[4. Searching](#searching)
 
-[5. Accepting](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications#accepting)
+[5. Accepting](#accepting)
 
-[6. Offline Behavior](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications#offline-behaviour)
+[6. Offline Behavior](#offline-behaviour)
 
-[7. Location](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications#location)
+[7. Location](#location)
 
 
 ## Requests
@@ -42,8 +42,9 @@ As a rider, I want to request rides between two locations.
 #### US 01.02.01
 As a rider, I want to see current requests I have open.
 
-| Use Case Name | SeeOpenRequests |
+| #2 | |
 |---|---|
+| Use Case Name | <b>SeeOpenRequests</b> |
 | Description | As a rider, I want to see current requests I have open. |
 | Actors | Rider |
 | Goal | Rider sees all current requests they have open.  |
@@ -51,7 +52,7 @@ As a rider, I want to see current requests I have open.
 | Preconditions | The user has requests open |
 | Post conditions | The rider sees a list of zero to many of their open requests |
 | Basic Flow | <ol><li>System displays list of open requests the user has.</li><li>item2</li></ol> |
-| Exceptions | &nbsp;&nbsp;1. If the user has no open requests<br>&nbsp;&nbsp;1.1. Display message in place of list informing rider that they have no open requests|
+| Exceptions | &nbsp;&nbsp;1. If the user has no open requests<br>&nbsp;&nbsp;1.1. System displays message in place of list indicating no open requests |
 | Constraints | Requests are user specific |
 | Extends | |
 | Related | US 01.02.01 |
@@ -501,3 +502,5 @@ As a driver, I want to view start and end geo locations on a map for a request.
 ---
 
 [Top](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications#)
+
+Reference: https://github.com/CMPUT301F15T09/Cloud9/wiki/Use-Cases
