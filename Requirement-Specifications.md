@@ -19,13 +19,14 @@
 As a rider, I want to request rides between two locations.
 
 |Use Case Name| US xx.xx.xx |
+|---|---|
 | Description |  |
 | Actors | |
 | Goal | |
 | Trigger | |
 | Preconditions | |
 | Post conditions | |
-| Basic Flow | |
+| Basic Flow | <ol><li>test</li></ol> |
 | Exceptions | |
 | Constraints | |
 | Related | |
