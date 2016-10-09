@@ -72,23 +72,24 @@ As a rider, I want to see current requests I have open.
 #### US 01.03.01
 As a rider, I want to be notified if my request is accepted.
 
-| Use Case Name | |
+| Use Case Name | AcceptedRequestNotification|
 |---|---|
-| Description |  |
-| Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
-| Post conditions | |
+| Description | As a rider, I want to be notified if my request is accepted. |
+| Actors | Rider, Driver |
+| Goal | The rider is notified that their request was accepted by a driver.|
+| Trigger | A driver accepts the rider's request.|
+| Preconditions | The rider has made a request and the driver has accepted that request.|
+| Post conditions | The rider is notified that their request was taken.|
 | Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
-| Exceptions | |
+| Exceptions | &nbsp;&nbsp; The rider's request is never accepted.|
 | Constraints | |
 | Related | US xx.xx.xx |
 
 ##### Test
- 
+1. The rider opens a request for a ride and submits the request.
+2. The driver accepts the user's request.
 ##### Acceptance Criterion
-
+1. The user is notified by some visual indication that their ride was accepted.
 ---
 
 #### US 01.04.01
