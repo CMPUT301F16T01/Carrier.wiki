@@ -26,9 +26,9 @@ As a rider, I want to request rides between two locations.
 | Preconditions | None. |
 | Post conditions | The user is notified that their request has been made. |
 | Basic Flow | <ol><li>The user inputs a source location.</li><li>The user specifies a destination.</li><li>The user specifies a fare.</li></ol> |
-| Exceptions | |
+| Exceptions | &nbsp;&nbsp; 2.1 The rider specified a destination that is the same as the source location. <br>&nbsp;&nbsp; 2.2 Either source or destination is blank. <br>&nbsp;&nbsp; 3.1 The rider does not choose a fare. |
 | Constraints | |
-| Related | US xx.xx.xx |
+| Related | |
 
 ##### Test
 1. The user opens a request for a ride.
