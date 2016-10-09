@@ -80,7 +80,7 @@ As a rider, I want to be notified if my request is accepted.
 | Trigger | A driver accepts the rider's request.|
 | Preconditions | The rider has made a request and the driver has accepted that request.|
 | Post conditions | The rider is notified that their request was taken.|
-| Basic Flow | <ol><li>The driver accepts the rider's request</li></ol> |
+| Basic Flow | <ol><li>The rider is notified.</li></ol> |
 | Exceptions | The rider's request is never accepted.|
 | Constraints | |
 | Related | US xx.xx.xx |
