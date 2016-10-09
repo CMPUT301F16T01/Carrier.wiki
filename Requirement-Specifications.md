@@ -80,7 +80,7 @@ As a rider, I want to be notified if my request is accepted.
 | Trigger | A driver accepts the rider's request.|
 | Preconditions | The rider has made a request and the driver has accepted that request.|
 | Post conditions | The rider is notified that their request was taken.|
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
+| Basic Flow | <ol><li>The driver accepts the rider's request</li></ol> |
 | Exceptions | The rider's request is never accepted.|
 | Constraints | |
 | Related | US xx.xx.xx |
@@ -122,7 +122,7 @@ As a rider, I want to be able to phone or email the driver who accepted a reques
 | Trigger | The rider navigates to a part of the app where the driver's contact information is contained. |
 | Preconditions | The driver has accepted the rider's request.|
 | Post conditions | The rider can see the driver's contact information and subsequently can call them or email them.|
-| Basic Flow | <ol><li>1. The rider navigates to the driver's contact information.</li></ol> |
+| Basic Flow | <ol><li>The rider navigates to the driver's contact information.</li></ol> |
 | Exceptions | |
 | Constraints | |
 | Related | US xx.xx.xx |
@@ -165,7 +165,7 @@ As a rider, I want to confirm the completion of a request and enable payment.
 | Trigger | The driver confirms that the ride is completed. |
 | Preconditions | The driver has accepted the request that the rider has made and the driver completes the ride.|
 | Post conditions | Payment is enabled for the rider. |
-| Basic Flow | <ol><li>The rider confirms the completion of the ride.</li><li>item2</li></ol> |
+| Basic Flow | <ol><li>The rider confirms the completion of the ride.</li></ol> |
 | Exceptions | |
 | Constraints | |
 | Related | US xx.xx.xx |
