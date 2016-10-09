@@ -2,3 +2,4 @@
 | --- | --- |
 | Rider | |
 | Driver | | 
+| Fair Fare | | 
