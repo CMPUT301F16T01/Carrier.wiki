@@ -17,15 +17,15 @@
 #### US 01.01.01
 As a rider, I want to request rides between two locations.
 
-| Use Case Name | |
+| Use Case Name | RiderRequest|
 |---|---|
-| Description |  |
-| Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
-| Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
+| Description |As a rider, I want to request rides between two locations.|
+| Actors |Rider|
+| Goal |Rider is able to request a ride between two locations.|
+| Trigger | User initiates a ride request. |
+| Preconditions | None. |
+| Post conditions | The user is notified that their request has been made. |
+| Basic Flow | <ol><li>The user inputs a source location.</li><li>The user specifies a destination.</li><li>The user specifies a fare.</li></ol> |
 | Exceptions | |
 | Constraints | |
 | Related | US xx.xx.xx |
