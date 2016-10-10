@@ -10,20 +10,18 @@
 + (US 01.08.01) As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
 
 ### Status
-
 + (US 02.01.01) As a rider or driver, I want to see the status of a request that I am involved in
+
 ### User Profile
 + (US 03.01.01) As a user, I want a profile with a unique username and my contact information.
 + (US 03.02.01) As a user, I want to edit the contact information in my profile.
 + (US 03.03.01) As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
 
 ### Location
-
 + (US 10.01.01) As a rider, I want to specify a start and end geo locations on a map for a request.
 + (US 10.02.01) As a driver, I want to view start and end geo locations on a map for a request.
 
 ### Accepting
-
 + (US 05.01.01) As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
 + (US 05.02.01) As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations.
 + (US 05.03.01) As a driver, I want to see if my acceptance was accepted.
