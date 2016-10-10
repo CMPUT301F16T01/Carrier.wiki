@@ -1,4 +1,4 @@
-## Use Cases TODO for Project Part 4
+## TODO for Project Part 4
 ### Requests
 + (US 01.01.01) As a rider, I want to request rides between two locations.
 + (US 01.02.01) As a rider, I want to see current requests I have open.
@@ -16,15 +16,35 @@
 + (US 03.01.01) As a user, I want a profile with a unique username and my contact information.
 + (US 03.02.01) As a user, I want to edit the contact information in my profile.
 + (US 03.03.01) As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
+
 ### Location
+
 + (US 10.01.01) As a rider, I want to specify a start and end geo locations on a map for a request.
 + (US 10.02.01) As a driver, I want to view start and end geo locations on a map for a request.
+
 ### Accepting
+
 + (US 05.01.01) As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
 + (US 05.02.01) As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations.
 + (US 05.03.01) As a driver, I want to see if my acceptance was accepted.
 + (US 05.04.01) As a driver, I want to be notified if my ride offer was accepted.
-## Other
-+ UML for Project Part 3 *due Monday, October 24th*
 
-## Use Cases TODO for Project Part 5
+### Other
++ UML for Project Part 3 **due Monday, October 24th**
+
+## TODO for Project Part 5
+
+### Searching
++ (US 04.01.01) As a driver, I want to browse and search for open requests by geo-location.
++ (US 04.02.01) As a driver, I want to browse and search for open requests by keyword.
+
+### Offline Behaviour
++ (US 08.01.01) As an driver, I want to see requests that I already accepted while offline.
++ (US 08.02.01) As a rider, I want to see requests that I have made while offline.
++ (US 08.03.01) As a rider, I want to make requests that will be sent once I get connectivity again.
++ (US 08.04.01) As a driver, I want to accept requests that will be sent once I get connectivity again.
+
+### Other
++ Advertising Video
++ Presentation prep
++ Refactoring
