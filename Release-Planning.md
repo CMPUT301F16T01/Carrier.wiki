@@ -8,7 +8,9 @@
 + (US 01.06.01) As a rider, I want an estimate of a fair fare to offer to drivers.
 + (US 01.07.01) As a rider, I want to confirm the completion of a request and enable payment.
 + (US 01.08.01) As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
+
 ### Status
+
 + (US 02.01.01) As a rider or driver, I want to see the status of a request that I am involved in
 ### User Profile
 + (US 03.01.01) As a user, I want a profile with a unique username and my contact information.
