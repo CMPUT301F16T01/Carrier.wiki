@@ -1,4 +1,4 @@
-## TODO for Project Part 4
+## TODO for Project Part 4 (due Monday, November 14th @ 4pm)
 ### Requests
 + (US 01.01.01) As a rider, I want to request rides between two locations.
 + (US 01.02.01) As a rider, I want to see current requests I have open.
@@ -30,7 +30,7 @@
 ### Other
 + UML for Project Part 3 **due Monday, October 24th**
 
-## TODO for Project Part 5
+## TODO for Project Part 5 (due Monday, November 28th @ 4pm)
 
 ### Searching
 + (US 04.01.01) As a driver, I want to browse and search for open requests by geo-location.
