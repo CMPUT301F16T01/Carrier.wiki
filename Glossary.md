@@ -6,13 +6,15 @@
 | Term | Description |
 | --- | --- |
 | Driver | The service providers of Carrier, those who take requests from riders and bring them from source to destination. | 
+| Offered Driver | One of possibly many drivers who have accepted a rider's request | 
 | Confirmed Driver | The driver who a rider has chosen to fulfill a request | 
+
 
 
 | Term | Description |
 | --- | --- |
 | Request | The ride that the rider wishes to go on that they are asking a driver to fulfill. The rider specifies a source, destination, and a fare that they are willing to pay. Driver's within a rider's vicinity can see their requests. |
-| Open Request |  |
+| Open Request | A request that has no offered drivers  |
 | Accepted Request | A request that one or more drivers has accepted the rider's offer for. |
 | Confirmed Request | A request where the rider has confirmed a driver to fulfill the request |
 | Complete Request | A request where the rider has been driven from the requested start to the requested end location by the confirmed driver |
