@@ -81,13 +81,14 @@ As a rider, I want to be notified if my request is accepted.
 | Preconditions | The rider has made a request and the driver has accepted that request.|
 | Post conditions | The rider is notified that their request was taken.|
 | Basic Flow | <ol><li>The rider is notified.</li></ol> |
-| Exceptions | The rider's request is never accepted.|
+| Exceptions | |
 | Constraints | |
-| Related | US xx.xx.xx |
+| Related | US 01.03.01 |
 
 ##### Test
 1. The rider opens a request for a ride and submits the request.
 2. The driver accepts the user's request.
+
 ##### Acceptance Criterion
 1. The user is notified by some visual indication that their ride was accepted.
 ---
@@ -125,12 +126,13 @@ As a rider, I want to be able to phone or email the driver who accepted a reques
 | Basic Flow | <ol><li>The rider navigates to the driver's contact information.</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related | US xx.xx.xx |
+| Related | US 01.05.01 |
 
 ##### Test
 1. The rider opens a request and submits it.
 2. The driver accepts the driver's request.
 3. The rider navigates to the driver's contact information page and is able to call/email them.
+
 ##### Acceptance Criterion
 1. The rider can access their driver's contact information.
 ---
@@ -168,12 +170,13 @@ As a rider, I want to confirm the completion of a request and enable payment.
 | Basic Flow | <ol><li>The rider confirms the completion of the ride.</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related | US xx.xx.xx |
+| Related | US 01.07.01 |
 
 ##### Test
 1. The rider opens a request and submits it.
 2. The driver accepts the rider's request.
 3. The driver completes the ride.
+
 ##### Acceptance Criterion
 1. The rider is notified with some visual indication that their ride has been confirmed complete.
 2. The rider is able to confirm that the ride was indeed complete.
