@@ -366,16 +366,16 @@ As a driver, I want to see if my acceptance was accepted.
 
 | Use Case Name | |
 |---|---|
-| Description |  |
+| Description |As a driver, I want to see if my acceptance was accepted.  |
 | Actors | |
-| Goal | |
-| Trigger | |
+| Goal |Provide a driver with a way to see if their acceptance has been accepted by the rider.|
+| Trigger | The driver attempts to view their confirmed requests|
 | Preconditions | |
 | Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
+| Basic Flow | <ol><li>Driver attempts to view confirmed requests</li><li>The driver views the list of confirmed requests.</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related | US xx.xx.xx |
+| Related | US 05.03.01 |
 
 ---
 
@@ -384,16 +384,16 @@ As a driver, I want to be notified if my ride offer was accepted.
 
 | Use Case Name | |
 |---|---|
-| Description |  |
+| Description |As a driver, I want to be notified if my ride offer was accepted.  |
 | Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
+| Goal | The goal is to provide a driver with a notification when their ride has been confirmed. |
+| Trigger | Will occur when a rider confirms the driver in their request. |
+| Preconditions | A driver has accepted the a request|
 | Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
+| Basic Flow | <ol><li>Driver accepts a request</li><li>Rider confirms the driver.</li><li>Driver is notified that they have been accepted as the driver by the rider.</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related | US xx.xx.xx |
+| Related | US 05.04.01 |
 ---
 
 [Top](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications#)
