@@ -323,7 +323,7 @@ As a driver,  I want to accept a request I agree with and accept that offered pa
 
 | Use Case Name | |
 |---|---|
-| Description |  |
+| Description | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion. |
 | Actors | Driver |
 | Goal | Provide the driver with a way to accept a request. |
 | Trigger | Driver looks at the list of open requests/ |
@@ -333,6 +333,13 @@ As a driver,  I want to accept a request I agree with and accept that offered pa
 | Exceptions |<ol><li> The request has been cancelled after the driver requests the information but before it has been accepted.</li></ol> |
 | Constraints | |
 | Related | US 05.01.01 |
+##### Test
+1. The driver opens a list of requests
+2. Driver selects a request from the list
+3. Driver accepts the request.
+4. User should be notified that their request has been accepted.
+##### Acceptance Criterion
+1. The driver is visually notified that they have accepted a request
 
 ---
 
@@ -341,16 +348,16 @@ As a driver, I want to view a list of things I have accepted that are pending, e
 
 | Use Case Name | |
 |---|---|
-| Description |  |
-| Actors | |
-| Goal | |
-| Trigger | |
+| Description | As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations. |
+| Actors | Driver|
+| Goal |Provide a driver with a list of pending requests that they have accepted. |
+| Trigger | The driver pushes a button to view their pending requests.|
 | Preconditions | |
 | Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
+| Basic Flow | <ol><li>Driver selects to view their pending requests.</li><li>Provide the driver with a list of requests that they have that are pending.</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related | US xx.xx.xx |
+| Related | US 05.02.01 |
 
 ---
 
