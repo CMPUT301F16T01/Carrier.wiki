@@ -324,15 +324,15 @@ As a driver,  I want to accept a request I agree with and accept that offered pa
 | Use Case Name | |
 |---|---|
 | Description |  |
-| Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
-| Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
-| Exceptions | |
+| Actors | Driver |
+| Goal | Provide the driver with a way to accept a request. |
+| Trigger | Driver looks at the list of open requests/ |
+| Preconditions |  |
+| Post conditions | The request has been marked accepted by one driver.|
+| Basic Flow | <ol><li>Driver chooses to view open requests</li><li>Driver chooses a request to accept</li></ol> |
+| Exceptions |<ol><li> The request has been cancelled after the driver requests the information but before it has been accepted.</li></ol> |
 | Constraints | |
-| Related | US xx.xx.xx |
+| Related | US 05.01.01 |
 
 ---
 
