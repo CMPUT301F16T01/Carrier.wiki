@@ -17,4 +17,4 @@
 | Confirmed Request | A request where the rider has confirmed a driver to fulfill the request |
 | Complete Request | A request where the rider has been driven from the requested start to the requested end location by the confirmed driver |
 | Paid Request | A complete request where the user has paid the driver. This is the most "finalized" form of a request and this request is only for historical and record keeping purposes. |
-| Cancelled Request | A request that a user has cancelled  |
+| Cancelled Request | A request that a user has cancelled before it is complete |
