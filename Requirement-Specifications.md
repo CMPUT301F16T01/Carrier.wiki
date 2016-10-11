@@ -136,6 +136,7 @@ As a rider, I want to be able to phone or email the driver who accepted a reques
 
 ##### Acceptance Criterion
 1. The rider can access their driver's contact information.
+
 ---
 
 #### US 01.06.01
@@ -182,6 +183,7 @@ As a rider, I want to confirm the completion of a request and enable payment.
 1. The rider is notified with some visual indication that their ride has been confirmed complete.
 2. The rider is able to confirm that the ride was indeed complete.
 3. The rider is able to pay for their ride.
+
 ---
 
 | #8 | |
