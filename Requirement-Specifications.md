@@ -91,6 +91,7 @@ As a rider, I want to be notified if my request is accepted.
 
 ##### Acceptance Criterion
 1. The user is notified by some visual indication that their ride was accepted.
+
 ---
 
 #### US 01.04.01
