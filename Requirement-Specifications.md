@@ -34,7 +34,7 @@ As a rider, I want to request rides between two locations.
 #### US 01.02.01
 As a rider, I want to see current requests I have open.
 
-| Use Case Name | <b>SeeOpenRequests</b> |
+| Use Case Name | SeeOpenRequests |
 |---|---|
 | Description | As a rider, I want to see current requests I have open. |
 | Actors | Rider |
@@ -81,7 +81,7 @@ As a rider, I want to be notified if my request is accepted.
 #### US 01.04.01
 As a rider, I want to cancel requests.
 
-| Use Case Name | <b>RiderCancelRequests</b> |
+| Use Case Name | RiderCancelRequests |
 |---|---|
 | Description | As a rider, I want to cancel requests. |
 | Actors | Rider |
@@ -117,7 +117,7 @@ As a rider, I want to be able to phone or email the driver who accepted a reques
 #### US 01.06.01
 As a rider, I want an estimate of a fair fare to offer to drivers.
 
-| Use Case Name | <b>GetFareEstimate</b> |
+| Use Case Name | GetFareEstimate |
 |---|---|
 | Description | As a rider, I want an estimate of a fair fare to offer to drivers. |
 | Actors | Rider |
@@ -153,7 +153,7 @@ As a rider, I want to confirm the completion of a request and enable payment.
 #### US 01.08.01
 As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
 
-| Use Case Name | <b>RiderAcceptsDriver</b> |
+| Use Case Name | RiderAcceptsDriver |
 |---|---|
 | Description | As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously. |
 | Actors | Rider, 1 or more drivers |
@@ -189,9 +189,14 @@ As a rider or driver, I want to see the status of a request that I am involved i
 | Related | US 02.01.01 |
 
 ---
+
+[Top](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications#)
+
 ## User profile
+
 #### US 03.01.01
 As a user, I want a profile with a unique username and my contact information.
+
 | Use Case Name | |
 |---|---|
 | Description |  |
