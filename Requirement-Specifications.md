@@ -28,7 +28,7 @@ As a rider, I want to request rides between two locations.
 | Basic Flow | <ol><li>The user inputs a source location.</li><li>The user specifies a destination.</li><li>The user specifies a fare.</li></ol> |
 | Exceptions | &nbsp;&nbsp; 2.1 The rider specified a destination that is the same as the source location. <br>&nbsp;&nbsp; 2.2 Either source or destination is blank. <br>&nbsp;&nbsp; 3.1 The rider does not choose a fare. |
 | Constraints | |
-| Related | |
+| Related | US 01.01.01 |
 
 ---
 #### US 01.02.01
@@ -176,7 +176,7 @@ As a rider, I want to confirm the completion of a request and enable payment.
 #### US 02.01.01
 As a rider or driver, I want to see the status of a request that I am involved in
 
-| Use Case Name | |
+| Use Case Name |  |
 |---|---|
 | Description |  |
 | Actors | |
@@ -187,7 +187,7 @@ As a rider or driver, I want to see the status of a request that I am involved i
 | Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related | US xx.xx.xx |
+| Related | US 02.01.01 |
 
 ---
 ## User profile
