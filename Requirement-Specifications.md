@@ -34,9 +34,8 @@ As a rider, I want to request rides between two locations.
 #### US 01.02.01
 As a rider, I want to see current requests I have open.
 
-| #2 | |
-|---|---|
 | Use Case Name | <b>SeeOpenRequests</b> |
+|---|---|
 | Description | As a rider, I want to see current requests I have open. |
 | Actors | Rider |
 | Goal | Rider sees all current requests they have open.  |
@@ -82,9 +81,8 @@ As a rider, I want to be notified if my request is accepted.
 #### US 01.04.01
 As a rider, I want to cancel requests.
 
-| #4 | |
-|---|---|
 | Use Case Name | <b>RiderCancelRequests</b> |
+|---|---|
 | Description | As a rider, I want to cancel requests. |
 | Actors | Rider |
 | Goal | Rider cancels a request they have open. |
@@ -119,9 +117,8 @@ As a rider, I want to be able to phone or email the driver who accepted a reques
 #### US 01.06.01
 As a rider, I want an estimate of a fair fare to offer to drivers.
 
-| #6 | |
-|---|---|
 | Use Case Name | <b>GetFareEstimate</b> |
+|---|---|
 | Description | As a rider, I want an estimate of a fair fare to offer to drivers. |
 | Actors | Rider |
 | Goal | Rider sees a fair estimate for their request |
@@ -153,9 +150,11 @@ As a rider, I want to confirm the completion of a request and enable payment.
 
 ---
 
-| #8 | |
-|---|---|
+#### US 01.08.01
+As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
+
 | Use Case Name | <b>RiderAcceptsDriver</b> |
+|---|---|
 | Description | As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously. |
 | Actors | Rider, 1 or more drivers |
 | Goal | Rider accepts one driver's acceptance |
