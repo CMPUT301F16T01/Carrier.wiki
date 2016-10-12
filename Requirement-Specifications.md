@@ -446,12 +446,10 @@ As a rider, I want to specify a start and end geo locations on a map for a reque
 
 ---
 
-#### US 10.02.01 _(added 2016-02-29)_
-As a driver, I want to view start and end geo locations on a map for a request.
-
-| Use Case Name | |
+| Location #2 |  |
 |---|---|
-| Description |  |
+| Use Case Name | |
+| Description | As a driver, I want to view start and end geo locations on a map for a request. |
 | Actors | |
 | Goal | |
 | Trigger | |
@@ -460,7 +458,7 @@ As a driver, I want to view start and end geo locations on a map for a request.
 | Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related | US xx.xx.xx |
+| Related | US  10.02.01|
 
 ---
 
