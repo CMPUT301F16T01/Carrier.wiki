@@ -14,11 +14,11 @@
 
 
 ## Requests
-#### US 01.01.01
-As a rider, I want to request rides between two locations.
 
-| Use Case Name | RiderRequest|
+
+|Request #1|  |
 |---|---|
+| Use Case Name | RiderRequest|
 | Description |As a rider, I want to request rides between two locations.|
 | Actors |Rider|
 | Goal |Rider is able to request a ride between two locations and are given visual indication that they have done so.|
@@ -31,11 +31,10 @@ As a rider, I want to request rides between two locations.
 | Related | US 01.01.01 |
 
 ---
-#### US 01.02.01
-As a rider, I want to see current requests I have open.
 
-| Use Case Name | SeeOpenRequests |
+|Request #2|  |
 |---|---|
+| Use Case Name | SeeOpenRequests |
 | Description | As a rider, I want to see current requests I have open. |
 | Actors | Rider |
 | Goal | Rider sees all current requests they have open.  |
@@ -60,11 +59,10 @@ As a rider, I want to see current requests I have open.
 
 ---
 
-#### US 01.03.01
-As a rider, I want to be notified if my request is accepted.
 
-| Use Case Name | AcceptedRequestNotification|
+|Request #3|  |
 |---|---|
+| Use Case Name | AcceptedRequestNotification|
 | Description | As a rider, I want to be notified if my request is accepted. |
 | Actors | Rider, Driver |
 | Goal | The rider is notified that their request was accepted by a driver by some visual indication.|
@@ -78,11 +76,10 @@ As a rider, I want to be notified if my request is accepted.
 
 ---
 
-#### US 01.04.01
-As a rider, I want to cancel requests.
 
-| Use Case Name | RiderCancelRequests |
+|Request #4|  |
 |---|---|
+| Use Case Name | RiderCancelRequests |
 | Description | As a rider, I want to cancel requests. |
 | Actors | Rider |
 | Goal | Rider cancels a request they have open. |
