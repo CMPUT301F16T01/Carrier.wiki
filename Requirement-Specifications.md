@@ -177,7 +177,7 @@ As a rider or driver, I want to see the status of a request that I am involved i
 
 | Use Case Name |  |
 |---|---|
-| Description |  |
+| Description | As a rider or driver, I want to see the status of a request that I am involved in  |
 | Actors | |
 | Goal | |
 | Trigger | |
@@ -199,7 +199,7 @@ As a user, I want a profile with a unique username and my contact information.
 
 | Use Case Name | |
 |---|---|
-| Description |  |
+| Description | As a user, I want a profile with a unique username and my contact information. |
 | Actors | |
 | Goal | |
 | Trigger | |
@@ -208,7 +208,7 @@ As a user, I want a profile with a unique username and my contact information.
 | Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related | US xx.xx.xx |
+| Related | US 03.01.01 |
 ---
 
 #### US 03.02.01
@@ -216,7 +216,7 @@ As a user, I want to edit the contact information in my profile.
 
 | Use Case Name | |
 |---|---|
-| Description |  |
+| Description | As a user, I want to edit the contact information in my profile.  |
 | Actors | |
 | Goal | |
 | Trigger | |
@@ -225,7 +225,7 @@ As a user, I want to edit the contact information in my profile.
 | Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related | US xx.xx.xx |
+| Related | US 03.02.01 |
 
 ---
 
@@ -234,7 +234,7 @@ As a user, I want to, when a username is presented for a thing, retrieve and sho
 
 | Use Case Name | |
 |---|---|
-| Description |  |
+| Description | As a user, I want to, when a username is presented for a thing, retrieve and show its contact information. |
 | Actors | |
 | Goal | |
 | Trigger | |
@@ -243,7 +243,7 @@ As a user, I want to, when a username is presented for a thing, retrieve and sho
 | Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related | US xx.xx.xx |
+| Related | US 03.03.01 |
 
 ---
 
