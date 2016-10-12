@@ -21,7 +21,7 @@ As a rider, I want to request rides between two locations.
 |---|---|
 | Description |As a rider, I want to request rides between two locations.|
 | Actors |Rider|
-| Goal |Rider is able to request a ride between two locations.|
+| Goal |Rider is able to request a ride between two locations and are given visual indication that they have done so.|
 | Trigger | User initiates a ride request. |
 | Preconditions | None. |
 | Post conditions | The user is notified that their request has been made. |
@@ -29,14 +29,6 @@ As a rider, I want to request rides between two locations.
 | Exceptions | &nbsp;&nbsp; 2.1 The rider specified a destination that is the same as the source location. <br>&nbsp;&nbsp; 2.2 Either source or destination is blank. <br>&nbsp;&nbsp; 3.1 The rider does not choose a fare. |
 | Constraints | |
 | Related | |
-
-##### Test
-1. The user opens a request for a ride.
-2. The user specifies a start and end location. 
-3. The user submits the request. 
-
-##### Acceptance Criterion
-1. There is _at least_ visual indication that the user has submitted a request. 
 
 ---
 #### US 01.02.01
@@ -76,21 +68,14 @@ As a rider, I want to be notified if my request is accepted.
 |---|---|
 | Description | As a rider, I want to be notified if my request is accepted. |
 | Actors | Rider, Driver |
-| Goal | The rider is notified that their request was accepted by a driver.|
+| Goal | The rider is notified that their request was accepted by a driver by some visual indication.|
 | Trigger | A driver accepts the rider's request.|
-| Preconditions | The rider has made a request and the driver has accepted that request.|
+| Preconditions | The rider has submitted a request and the driver has accepted that request.|
 | Post conditions | The rider is notified that their request was taken.|
 | Basic Flow | <ol><li>The rider receives visual indication that their request was accepted.</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related | US 01.03.01 |
-
-##### Test
-1. The rider opens a request for a ride and submits the request.
-2. The driver accepts the user's request.
-
-##### Acceptance Criterion
-1. The user is notified by some visual indication that their ride was accepted.
+| Related | US 01.03.01, US 01.01.01 |
 
 ---
 
@@ -127,15 +112,7 @@ As a rider, I want to be able to phone or email the driver who accepted a reques
 | Basic Flow | <ol><li>The rider opens the app and navigates to the driver's contact information.</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related | US 01.05.01 |
-
-##### Test
-1. The rider opens a request and submits it.
-2. The driver accepts the driver's request.
-3. The rider navigates to the driver's contact information page and is able to call/email them.
-
-##### Acceptance Criterion
-1. The rider can access their driver's contact information.
+| Related | US 01.05.01, US 01.01.01 |
 
 ---
 
@@ -173,16 +150,6 @@ As a rider, I want to confirm the completion of a request and enable payment.
 | Exceptions | &nbsp;&nbsp; 2.1 The rider is unable to pay for the ride.|
 | Constraints | |
 | Related | US 01.07.01 |
-
-##### Test
-1. The rider opens a request and submits it.
-2. The driver accepts the rider's request.
-3. The driver completes the ride.
-
-##### Acceptance Criterion
-1. The rider is notified with some visual indication that their ride has been confirmed complete.
-2. The rider is able to confirm that the ride was indeed complete.
-3. The rider is able to pay for their ride.
 
 ---
 
