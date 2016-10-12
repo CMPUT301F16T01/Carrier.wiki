@@ -233,14 +233,14 @@
 [Top](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications#)
 
 ## Searching
-#### US 04.01.01
-As a driver, I want to browse and search for open requests by geo-location.
+
+
 
 
 |Searching #1|  |
 |---|---|
 | Use Case Name | |
-| Description |  |
+| Description | As a driver, I want to browse and search for open requests by geo-location. |
 | Actors | |
 | Goal | |
 | Trigger | |
@@ -249,7 +249,7 @@ As a driver, I want to browse and search for open requests by geo-location.
 | Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related | US xx.xx.xx |
+| Related | US 04.01.01 |
 
 ---
 
@@ -273,11 +273,10 @@ As a driver, I want to browse and search for open requests by geo-location.
 [Top](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications#)
 
 ## Accepting
-#### US 05.01.01
-As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
 
-| Use Case Name | |
+| Accepting #1 | |
 |---|---|
+| Use Case Name | |
 | Description | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion. |
 | Actors | Driver |
 | Goal | Provide the driver with a way to accept a request. |
@@ -288,21 +287,15 @@ As a driver,  I want to accept a request I agree with and accept that offered pa
 | Exceptions |<ol><li> The request has been cancelled after the driver requests the information but before it has been accepted.</li></ol> |
 | Constraints | |
 | Related | US 05.01.01 |
-##### Test
-1. The driver opens a list of requests
-2. Driver selects a request from the list
-3. Driver accepts the request.
-4. User should be notified that their request has been accepted.
-##### Acceptance Criterion
-1. The driver is visually notified that they have accepted a request
+
 
 ---
 
-#### US 05.02.01
-As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations.
 
-| Use Case Name | |
+
+| Accepting #2 | |
 |---|---|
+| Use Case Name | |
 | Description | As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations. |
 | Actors | Driver|
 | Goal |Provide a driver with a list of pending requests that they have accepted. |
@@ -316,11 +309,10 @@ As a driver, I want to view a list of things I have accepted that are pending, e
 
 ---
 
-#### US 05.03.01
-As a driver, I want to see if my acceptance was accepted.
 
-| Use Case Name | |
+| Accepting #3 | |
 |---|---|
+| Use Case Name | |
 | Description |As a driver, I want to see if my acceptance was accepted.  |
 | Actors | |
 | Goal |Provide a driver with a way to see if their acceptance has been accepted by the rider.|
@@ -334,11 +326,9 @@ As a driver, I want to see if my acceptance was accepted.
 
 ---
 
-#### US 05.04.01
-As a driver, I want to be notified if my ride offer was accepted.
-
-| Use Case Name | |
+| Accepting #4 | |
 |---|---|
+| Use Case Name | |
 | Description |As a driver, I want to be notified if my ride offer was accepted.  |
 | Actors | |
 | Goal | The goal is to provide a driver with a notification when their ride has been confirmed. |
@@ -353,13 +343,13 @@ As a driver, I want to be notified if my ride offer was accepted.
 
 [Top](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications#)
 
-## Offline behavior
-#### US 08.01.01
-As an driver, I want to see requests that I already accepted while offline.
+## Offline Behavior 
 
-| Use Case Name | |
+
+| Offline Behavior #1| |
 |---|---|
-| Description |  |
+| Use Case Name | |
+| Description | As an driver, I want to see requests that I already accepted while offline. |
 | Actors | |
 | Goal | |
 | Trigger | |
@@ -368,15 +358,16 @@ As an driver, I want to see requests that I already accepted while offline.
 | Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related | US xx.xx.xx |
+| Related | US 08.01.01 |
 ---
 
-#### US 08.02.01
-As a rider, I want to see requests that I have made while offline.
 
-| Use Case Name | |
+
+
+| Offline Behavior #2 | |
 |---|---|
-| Description |  |
+| Use Case Name | |
+| Description | As a rider, I want to see requests that I have made while offline. |
 | Actors | |
 | Goal | |
 | Trigger | |
@@ -385,34 +376,16 @@ As a rider, I want to see requests that I have made while offline.
 | Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related | US xx.xx.xx |
-
----
-
-#### US 08.03.01
-As a rider, I want to make requests that will be sent once I get connectivity again.
-
-| Use Case Name | |
-|---|---|
-| Description |  |
-| Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
-| Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
-| Exceptions | |
-| Constraints | |
-| Related | US xx.xx.xx |
+| Related | US 08.02.01 |
 
 ---
 
-#### US 08.04.01
-As a driver, I want to accept requests that will be sent once I get connectivity again.
 
-| Use Case Name | |
+
+| Offline Behavior #3 | |
 |---|---|
-| Description |  |
+| Use Case Name | |
+| Description | As a rider, I want to make requests that will be sent once I get connectivity again. |
 | Actors | |
 | Goal | |
 | Trigger | |
@@ -421,19 +394,37 @@ As a driver, I want to accept requests that will be sent once I get connectivity
 | Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related | US xx.xx.xx |
+| Related | US 08.03.01 |
+
+---
+
+
+| Offline Behavior #4 | |
+|---|---|
+| Use Case Name | |
+| Description | As a driver, I want to accept requests that will be sent once I get connectivity again. |
+| Actors | |
+| Goal | |
+| Trigger | |
+| Preconditions | |
+| Post conditions | |
+| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
+| Exceptions | |
+| Constraints | |
+| Related | US 08.04.01 |
 
 ---
 
 [Top](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications#)
 
 ## Location
-#### US 10.01.01 
-As a rider, I want to specify a start and end geo locations on a map for a request.
+  
 
-| Use Case Name | |
+
+| Location #1 | |
 |---|---|
-| Description |  |
+| Use Case Name | |
+| Description | As a rider, I want to specify a start and end geo locations on a map for a request. |
 | Actors | |
 | Goal | |
 | Trigger | |
@@ -442,7 +433,7 @@ As a rider, I want to specify a start and end geo locations on a map for a reque
 | Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related | US xx.xx.xx |
+| Related | US 10.01.01 |
 
 ---
 
