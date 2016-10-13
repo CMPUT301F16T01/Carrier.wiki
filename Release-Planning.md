@@ -59,7 +59,7 @@
 
 #Specific Release Plan for Project Part 4 (In progress...)
 
-Week of 17th to 21st (Meeting Oct 19)
+### Week of 17th to 21st (Meeting Oct 19)
 * Midterms 
    * Mandy (2)
    * Bennett (0)
@@ -76,7 +76,7 @@ Week of 17th to 21st (Meeting Oct 19)
 * Due Dates
    * Oct 24 Project Part 3 DUE
 
-Week of 24th to 28th (Meeting Oct 26) POWER WEEKEND AFTER MIDTERMS
+### Week of 24th to 28th (Meeting Oct 26) POWER WEEKEND AFTER MIDTERMS
 * Midterms
    * Kieter (2)
    * Mike (2)
@@ -86,12 +86,12 @@ Week of 24th to 28th (Meeting Oct 26) POWER WEEKEND AFTER MIDTERMS
 * Work
    * 5 user cases
 
-Week of 31th to 4th (Meeting Nov 2) 
+### Week of 31th to 4th (Meeting Nov 2) 
 * Work
    * 5 user cases
 
 
-Week of 7th to 11th (Meeting Nov 9) READING WEEK
+### Week of 7th to 11th (Meeting Nov 9) READING WEEK
 * Work
    * 5 user cases
 * Due Dates
@@ -101,11 +101,11 @@ Week of 7th to 11th (Meeting Nov 9) READING WEEK
 
 #Specific Release Plan for Project Part 5 (In progress...)
 
-Week of 14th to 18th (Meeting Nov 16) 
+### Week of 14th to 18th (Meeting Nov 16) 
 * Work
    * 6 user cases
 
-Week of 21th to 25th (Meeting Nov 23) 
+### Week of 21th to 25th (Meeting Nov 23) 
 * Work
    * Finalization
    * Documentation
