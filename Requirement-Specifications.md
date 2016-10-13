@@ -276,7 +276,7 @@
 
 | Accepting #1 | |
 |---|---|
-| Use Case Name | |
+| Use Case Name |DriverOfferOnRequest |
 | Description | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion. |
 | Actors | Driver |
 | Goal | Provide the driver with a way to accept a request. |
@@ -284,7 +284,7 @@
 | Preconditions |  |
 | Post conditions | The request has been marked accepted by one driver.|
 | Basic Flow | <ol><li>Driver chooses to view open requests</li><li>Driver chooses a request to accept</li></ol> |
-| Exceptions |<ol><li> The request has been cancelled after the driver requests the information but before it has been accepted.</li></ol> |
+| Exceptions | |
 | Constraints | |
 | Related | US 05.01.01 |
 
@@ -295,7 +295,7 @@
 
 | Accepting #2 | |
 |---|---|
-| Use Case Name | |
+| Use Case Name | DriverPendingAccepts|
 | Description | As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations. |
 | Actors | Driver|
 | Goal |Provide a driver with a list of pending requests that they have accepted. |
@@ -312,7 +312,7 @@
 
 | Accepting #3 | |
 |---|---|
-| Use Case Name | |
+| Use Case Name | DriverConfirmedRequests|
 | Description |As a driver, I want to see if my acceptance was accepted.  |
 | Actors | |
 | Goal |Provide a driver with a way to see if their acceptance has been accepted by the rider.|
@@ -328,7 +328,7 @@
 
 | Accepting #4 | |
 |---|---|
-| Use Case Name | |
+| Use Case Name | NotifyDriverOnConfirmation|
 | Description |As a driver, I want to be notified if my ride offer was accepted.  |
 | Actors | |
 | Goal | The goal is to provide a driver with a notification when their ride has been confirmed. |
