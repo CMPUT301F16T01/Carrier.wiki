@@ -350,12 +350,12 @@
 |---|---|
 | Use Case Name | OfflineSeeDriverOffers |
 | Description | As an driver, I want to see requests that I already accepted while offline. |
-| Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
-| Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
+| Actors | Driver |
+| Goal | A driver can see their ride offers offline.|
+| Trigger | The driver is offline and navigates to a part of the app where they can view their offers.|
+| Preconditions | The driver is logged on and has offered rides while they were online and then go offline.|
+| Post conditions | The driver can view their offers. |
+| Basic Flow | <ol><li>The driver navigates to their offers.</li></ol> |
 | Exceptions | |
 | Constraints | |
 | Related | US 08.01.01 |
@@ -366,14 +366,14 @@
 
 | Offline Behavior #2 | |
 |---|---|
-| Use Case Name | OfflineSeeDriverOffers |
+| Use Case Name | OfflineSeeRiderRequests |
 | Description | As a rider, I want to see requests that I have made while offline. |
-| Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
-| Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
+| Actors | Rider |
+| Goal | See submitted requests while offline|
+| Trigger | Navigate to the part of the app where submitted requests are recorded|
+| Preconditions | The rider is logged on and has submitted requests while online and then goes offline. |
+| Post conditions | The rider can view their requests.|
+| Basic Flow | <ol><li>The rider navigates to their requests.</li></ol> |
 | Exceptions | |
 | Constraints | |
 | Related | US 08.02.01 |
