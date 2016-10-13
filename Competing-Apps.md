@@ -33,5 +33,4 @@ Notes: Again uses a map layout and a navigation bar. We were toying with the ide
 Notes: Again uses a map layout and a navigation bar. We were toying with the idea of having tabs.
 <img src="http://i.imgur.com/DnISSVm.png" alt=""  width="200" height="400" /><br>
 <img src="http://i.imgur.com/9kqlYRp.png" alt=""  width="200" height="400" /><br>
-<img src="http://i.imgur.com/qDDug7u.png" alt=""  width="200" height="400" /><br>
 <img src="http://i.imgur.com/P3JThnU.png" alt=""  width="200" height="400" /><br>
