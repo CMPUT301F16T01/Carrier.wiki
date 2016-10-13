@@ -1,10 +1,10 @@
-[1. General Plan for Part 4](## TODO for Project Part 4 (due Monday, November 14th @ 4pm))
+[1. General Plan for Part 4](https://github.com/CMPUT301F16T01/Carrier/wiki/Release-Planning#todo-for-project-part-4-due-monday-november-14th--4pm)
 
-[2. General Plan for Part 5](## TODO for Project Part 5 (due Monday, November 28th @ 4pm))
+[2. General Plan for Part 5](https://github.com/CMPUT301F16T01/Carrier/wiki/Release-Planning#todo-for-project-part-5-due-monday-november-28th--4pm)
 
-[3. Specific Plan for Part 4](#specificPart4)
+[3. Specific Plan for Part 4](https://github.com/CMPUT301F16T01/Carrier/wiki/Release-Planning#specificpart4)
 
-[4. Specific Plan for Part 5](#specificPart5)
+[4. Specific Plan for Part 5](https://github.com/CMPUT301F16T01/Carrier/wiki/Release-Planning#specificpart5)
 
 
 
