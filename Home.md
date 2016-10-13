@@ -13,3 +13,5 @@ Aircraft Carrier is a piece of machinery that transports many pieces of aircraft
 
 [3. Requirement Specifications](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications)
 
+[4. Grading for Part 2](https://github.com/CMPUT301F16T01/Carrier/wiki/Grading-for-Part-2)
+
