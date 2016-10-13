@@ -27,9 +27,6 @@
 + (US 05.03.01) As a driver, I want to see if my acceptance was accepted.
 + (US 05.04.01) As a driver, I want to be notified if my ride offer was accepted.
 
-### Other
-+ UML for Project Part 3 **due Monday, October 24th**
-
 ## TODO for Project Part 5 (due Monday, November 28th @ 4pm)
 
 ### Searching
