@@ -263,7 +263,7 @@
 | Trigger | Driver submits a search query based on a keyword. |
 | Preconditions | None. |
 | Post conditions | The driver sees a list of zero to many search results matched to the queried keyword, sorted in order of proximity to the driver's current location. |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
+| Basic Flow | <ol><li>The driver inputs a keyword for the query.</li><li>The system returns a list of open requests matched to the queried keyword, sorted in proximity to the driver's current location.</li></ol> |
 | Exceptions | 2 There are no open requests within range and/or there are no open requests that match the queried keyword.<br>2.1 The system returns no search results.  |
 | Constraints | Search results are limited by a range that is deemed "close enough" to the driver's current location. |
 | Related | US 04.02.01 |
