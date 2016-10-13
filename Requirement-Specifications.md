@@ -242,13 +242,13 @@
 | Use Case Name | SearchRequestsByGeoLocation |
 | Description | As a driver, I want to browse and search for open requests by geo-location. |
 | Actors | Driver |
-| Goal | Driver sees search results, prioritized by proximity to the driver. |
+| Goal | Driver sees search results, prioritized by proximity to the queried location. |
 | Trigger | Driver submits a search query based on their current location, or a different location of their choosing. |
-| Preconditions | There are open requests. |
+| Preconditions | None. |
 | Post conditions | The driver sees a list of zero to many search results, sorted in order of proximity to the location queried. |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
-| Exceptions | |
-| Constraints | |
+| Basic Flow | <ol><li>The driver inputs a location for the query.</li><li>The system returns a list of open requests, sorted in proximity to the queried location.</li></ol> |
+| Exceptions | 2 There are no open requests within range.<br>2.1 The system returns no search results. |
+| Constraints | Search results are limited by a range that is deemed "close enough" to the queried location. |
 | Related | US 04.01.01 |
 
 ---
@@ -256,16 +256,16 @@
 
 |Searching #2|  |
 |---|---|
-| Use Case Name | |
+| Use Case Name | SearchRequestsByKeyword |
 | Description | As a driver, I want to browse and search for open requests by keyword. |
-| Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
-| Post conditions | |
+| Actors | Driver |
+| Goal | Driver sees search results, prioritized by proximity to the driver's current location. |
+| Trigger | Driver submits a search query based on a keyword. |
+| Preconditions | None. |
+| Post conditions | The driver sees a list of zero to many search results matched to the queried keyword, sorted in order of proximity to the driver's current location. |
 | Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
-| Exceptions | |
-| Constraints | |
+| Exceptions | 2 There are no open requests within range and/or there are no open requests that match the queried keyword.<br>2.1 The system returns no search results.  |
+| Constraints | Search results are limited by a range that is deemed "close enough" to the driver's current location. |
 | Related | US 04.02.01 |
 
 ---
