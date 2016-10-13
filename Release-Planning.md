@@ -62,55 +62,55 @@
 Week of 17th to 21st (Meeting Oct 19)
 * Midterms 
    * Mandy (2)
-+ Bennett (0)
-+ Sarah (1)
-+Work
-+Bennett, Mandy, Sarah
-+XML
-+Kieter, Mike
-+Login + Login XML
-+Username + Passwords
-+Rider/driver separation
-+Setting “current user”
-+Doing UML in meeting
-+Due Dates
-+Oct 24 Project Part 3 DUE
+   * Bennett (0)
+   * Sarah (1)
+* Work
+   * Bennett, Mandy, Sarah
+      * XML
+      * Kieter, Mike
+      * Login + Login XML
+      * Username + Passwords
+      * Rider/driver separation
+      * Setting “current user”
+   * Doing UML in meeting
+* Due Dates
+   * Oct 24 Project Part 3 DUE
 
 Week of 24th to 28th (Meeting Oct 26) POWER WEEKEND AFTER MIDTERMS
-+Midterms
-+Kieter (2)
-+Mike (2)
-+Bennett (2)
-+Mandy (2)
-+Sarah (3)
-+Work
-+5 user cases
+* Midterms
+   * Kieter (2)
+   * Mike (2)
+   * Bennett (2)
+   * Mandy (2)
+   * Sarah (3)
+* Work
+   * 5 user cases
 
 Week of 31th to 4th (Meeting Nov 2) 
-+Work
-+5 user cases
+* Work
+   * 5 user cases
 
 
 Week of 7th to 11th (Meeting Nov 9) READING WEEK
-+Work
-+5 user cases
-+Due Dates
-+Nov 14 Project Part 4 DUE
+* Work
+   * 5 user cases
+* Due Dates
+   * Nov 14 Project Part 4 DUE
 
 
 
 #specificPart5
 
 Week of 14th to 18th (Meeting Nov 16) 
-+Work
-+6 user cases
+* Work
+   * 6 user cases
 
 Week of 21th to 25th (Meeting Nov 23) 
-+Work
-+Finalization
-+Documentation
-+Due Dates
-+Nov 28 Project Part 5 DUE
+* Work
+   * Finalization
+   * Documentation
+* Due Dates
+   * Nov 28 Project Part 5 DUE
 
 
 
