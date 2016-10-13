@@ -348,7 +348,7 @@
 
 | Offline Behavior #1| |
 |---|---|
-| Use Case Name | |
+| Use Case Name | OfflineSeeDriverOffers |
 | Description | As an driver, I want to see requests that I already accepted while offline. |
 | Actors | |
 | Goal | |
@@ -366,7 +366,7 @@
 
 | Offline Behavior #2 | |
 |---|---|
-| Use Case Name | |
+| Use Case Name | OfflineSeeDriverOffers |
 | Description | As a rider, I want to see requests that I have made while offline. |
 | Actors | |
 | Goal | |
