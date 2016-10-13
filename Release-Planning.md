@@ -60,10 +60,10 @@
 #specificPart4
 
 Week of 17th to 21st (Meeting Oct 19)
-+Midterms 
-+Mandy (2)
-+Bennett (0)
-+Sarah (1)
+* Midterms 
+   * Mandy (2)
++ Bennett (0)
++ Sarah (1)
 +Work
 +Bennett, Mandy, Sarah
 +XML
