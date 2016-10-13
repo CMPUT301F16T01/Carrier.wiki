@@ -239,13 +239,13 @@
 
 |Searching #1|  |
 |---|---|
-| Use Case Name | |
+| Use Case Name | SearchRequestsByGeoLocation |
 | Description | As a driver, I want to browse and search for open requests by geo-location. |
-| Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
-| Post conditions | |
+| Actors | Driver |
+| Goal | Driver sees search results, prioritized by proximity to the driver. |
+| Trigger | Driver submits a search query based on their current location, or a different location of their choosing. |
+| Preconditions | There are open requests. |
+| Post conditions | The driver sees a list of zero to many search results, sorted in order of proximity to the location queried. |
 | Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
 | Exceptions | |
 | Constraints | |
