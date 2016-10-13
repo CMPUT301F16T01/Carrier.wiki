@@ -57,7 +57,7 @@
 
 
 
-#specificPart4
+#Specific Release Plan for Project Part 4 (In progress...)
 
 Week of 17th to 21st (Meeting Oct 19)
 * Midterms 
@@ -99,7 +99,7 @@ Week of 7th to 11th (Meeting Nov 9) READING WEEK
 
 
 
-#specificPart5
+#Specific Release Plan for Project Part 5 (In progress...)
 
 Week of 14th to 18th (Meeting Nov 16) 
 * Work
