@@ -165,14 +165,14 @@
 
 |Status #1|  |
 |---|---|
-| Use Case Name |  |
+| Use Case Name | seeStatus |
 | Description | As a rider or driver, I want to see the status of a request that I am involved in  |
-| Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
-| Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
+| Actors | User |
+| Goal | See the status of a request |
+| Trigger | chooses a request to look at |
+| Preconditions | User is logged in and has made a request to see the status of |
+| Post conditions | none |
+| Basic Flow | <ol><li>User looks at request list</li><li>System displays icon showing the status</li><li>User clicks request</li><li>System displays text showing the status</li></ol> |
 | Exceptions | |
 | Constraints | |
 | Related | US 02.01.01 |
@@ -185,12 +185,12 @@
 
 |User Profile #1|  |
 |---|---|
-| Use Case Name | |
+| Use Case Name | uniqueRiderName, uniqueDriverName |
 | Description | As a user, I want a profile with a unique username and my contact information. |
-| Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
+| Actors | User |
+| Goal | Test to see if a username is unique. An email and phone number will be attached to the unique username |
+| Trigger | choosing to sign in or view or view a profile |
+| Preconditions | none |
 | Post conditions | |
 | Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
 | Exceptions | |
@@ -200,7 +200,7 @@
 
 |User Profile #2|  |
 |---|---|
-| Use Case Name | |
+| Use Case Name | editProfileInfo |
 | Description | As a user, I want to edit the contact information in my profile.  |
 | Actors | |
 | Goal | |
