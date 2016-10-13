@@ -369,7 +369,7 @@
 | Use Case Name | OfflineSeeRiderRequests |
 | Description | As a rider, I want to see requests that I have made while offline. |
 | Actors | Rider |
-| Goal | See submitted requests while offline|
+| Goal | See submitted requests while offline |
 | Trigger | Navigate to the part of the app where submitted requests are recorded|
 | Preconditions | The rider is logged on and has submitted requests while online and then goes offline. |
 | Post conditions | The rider can view their requests.|
@@ -384,14 +384,14 @@
 
 | Offline Behavior #3 | |
 |---|---|
-| Use Case Name | |
+| Use Case Name | OfflineMakeRequest |
 | Description | As a rider, I want to make requests that will be sent once I get connectivity again. |
-| Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
-| Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
+| Actors | Rider |
+| Goal | Make requests offline that will be sent once rider is back online. |
+| Trigger | The rider makes a request while offline, then goes back online. |
+| Preconditions | The rider is logged on and offline. |
+| Post conditions | The rider's request is posted. |
+| Basic Flow | <ol><li>The rider makes a request.</li><li>The rider goes back online.</li><li>The system posts all requests waiting in the queue.</li></ol> |
 | Exceptions | |
 | Constraints | |
 | Related | US 08.03.01 |
@@ -401,7 +401,7 @@
 
 | Offline Behavior #4 | |
 |---|---|
-| Use Case Name | |
+| Use Case Name | OfflineAcceptRequest |
 | Description | As a driver, I want to accept requests that will be sent once I get connectivity again. |
 | Actors | |
 | Goal | |
