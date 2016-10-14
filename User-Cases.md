@@ -193,7 +193,7 @@
 | Preconditions | none |
 | Post conditions | on success, account is created |
 | Basic Flow | <ol><li>User enters username</li><li>System records username</li></ol> |
-| Exceptions | 2. system records username\n 2.1 username is not unique\n 2.2 System prompts user to enter username again|
+| Exceptions | &nbsp;&nbsp; 2. system records username <br>&nbsp;&nbsp;  2.1 username is not unique <br>&nbsp;&nbsp; 2.2 System prompts user to enter username again|
 | Constraints | |
 | Related | US 03.01.01 |
 ---
