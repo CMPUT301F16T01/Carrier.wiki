@@ -1,13 +1,12 @@
-[1. General Plan for Part 4](https://github.com/CMPUT301F16T01/Carrier/wiki/Release-Planning#todo-for-project-part-4-due-monday-november-14th--4pm)
-
-[2. General Plan for Part 5](https://github.com/CMPUT301F16T01/Carrier/wiki/Release-Planning#todo-for-project-part-5-due-monday-november-28th--4pm)
-
-[3. Specific Plan for Part 4](https://github.com/CMPUT301F16T01/Carrier/wiki/Release-Planning#specificpart4)
-
-[4. Specific Plan for Part 5](https://github.com/CMPUT301F16T01/Carrier/wiki/Release-Planning#specificpart5)
+[1. Project Timeline](#Project-Timeline)
+[2. Use Cases for Project Part 4]()
+[3. Use Cases for Project Part 5]()
+[4. Additional Information]()
 
 # Project Timeline
+
 Plan: Address a certain number of use cases every week.
+
 Contingency: 
 
 ### OCT 09 to OCT 15
