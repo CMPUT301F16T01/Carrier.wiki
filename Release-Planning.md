@@ -55,6 +55,8 @@ Contingency: We have reading week and a week before project part five as a buffe
 * Deadlines: **PROJECT PART 5** (NOV 28, Mon)
 
 # Use Cases for Project Part 4
+These are the use cases we have prioritized for this project part. 
+
 ### Requests
 + US 01.01.01 - US 01.08.01
 
