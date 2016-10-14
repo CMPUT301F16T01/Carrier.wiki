@@ -280,7 +280,7 @@
 | Description | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion. |
 | Actors | Driver |
 | Goal | Provide the driver with a way to accept a request. |
-| Trigger | Driver looks at the list of open requests/ |
+| Trigger | Driver looks at the list of open requests and wishes to accept one. |
 | Preconditions |  |
 | Post conditions | The request has been marked accepted by one driver.|
 | Basic Flow | <ol><li>Driver chooses to view open requests</li><li>Driver chooses a request to accept</li></ol> |
@@ -299,7 +299,7 @@
 | Description | As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations. |
 | Actors | Driver|
 | Goal |Provide a driver with a list of pending requests that they have accepted. |
-| Trigger | The driver pushes a button to view their pending requests.|
+| Trigger | The driver requests to view their pending requests.|
 | Preconditions | |
 | Post conditions | |
 | Basic Flow | <ol><li>Driver selects to view their pending requests.</li><li>Provide the driver with a list of requests that they have that are pending.</li></ol> |
