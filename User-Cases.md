@@ -189,11 +189,11 @@
 | Description | As a user, I want a profile with a unique username and my contact information. |
 | Actors | User |
 | Goal | Test to see if a username is unique. An email and phone number will be attached to the unique username |
-| Trigger | choosing to sign in or view or view a profile |
+| Trigger | choosing to sign in |
 | Preconditions | none |
-| Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
-| Exceptions | |
+| Post conditions | on success, account is created |
+| Basic Flow | <ol><li>User enters username</li><li>System records username</li></ol> |
+| Exceptions | 2. system records username\n 2.1 username is not unique\n 2.2 System prompts user to enter username again|
 | Constraints | |
 | Related | US 03.01.01 |
 ---
@@ -216,14 +216,14 @@
 
 |User Profile #3|  |
 |---|---|
-| Use Case Name | |
+| Use Case Name | getProfile |
 | Description | As a user, I want to, when a username is presented for a thing, retrieve and show its contact information. |
-| Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
-| Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
+| Actors | User |
+| Goal | Show a users profile. Profile includes username, email and password. |
+| Trigger | User sees a user name of rider or driver that they want more information about |
+| Preconditions | User is logged in and is able to see usernames for any reason |
+| Post conditions | on success, the information will be seen |
+| Basic Flow | <ol><li>User clicks on username they want more info about</li><li>System displays that info</li></ol> |
 | Exceptions | |
 | Constraints | |
 | Related | US 03.03.01 |
