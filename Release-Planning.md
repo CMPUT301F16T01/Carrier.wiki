@@ -6,8 +6,50 @@
 
 [4. Specific Plan for Part 5](https://github.com/CMPUT301F16T01/Carrier/wiki/Release-Planning#specificpart5)
 
+# Project Timeline
+Plan: Address a certain number of use cases every week.
+Contingency: 
 
+### OCT 09 to OCT 15
+* Meeting: Oct 12
+* Deadlines: PROJECT PART 2 (OCT 14, Fri)
 
+### OCT 16 to OCT 22
+* Meeting: Oct 19, develop UML diagram
+* Complete 3 use cases (for Project Part 4)
+* Finish XML based on storyboard and mock-ups
+* Create a working login activity
+* Address User Profile use cases 
+
+### OCT 23 to OCT 29
+* Meeting: Oct 26
+* Deadlines: PROJECT PART 3 (OCT 24, Mon)
+* Complete 5 use cases (for Project Part 4)
+
+### OCT 30 to NOV 05
+* Meeting: Nov 02
+* Complete 5 use cases (for Project Part 4)
+
+### NOV 06 to NOV 12 
+* **READING WEEK**
+* Meeting: Nov 09
+* Complete 5 use cases (for Project Part 4)
+* Contingency: This is a "catch up and get ahead" week, where we will address missed use cases and try to do future ones if we have run out of time
+
+### NOV 13 to NOV 19
+* Meeting: Nov 16
+* Deadlines: PROJECT PART 4 (NOV 14, Mon)
+* Complete 6 use cases (final ones)
+
+### NOV 20 to NOV 26
+* Meeting: Nov 23
+* All use cases should be complete or caught up on immediately.
+* This week is for refactoring and polishing our code. 
+* We will also be preparing the demo for our app. 
+
+### NOV 27 to DEC 03
+* Meeting: **no meeting**
+* Deadlines: **PROJECT PART 5** (NOV 28, Mon)
 
 ## TODO for Project Part 4 (due Monday, November 14th @ 4pm)
 ### Requests
