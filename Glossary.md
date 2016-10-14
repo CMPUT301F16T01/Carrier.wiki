@@ -9,6 +9,7 @@
 | Driver | Those who provide rides within Carrier. They offer to fulfill requests from riders and bring them from source to destination. A driver is a user. | 
 | Offering Driver | One of possibly many drivers who have offered to fulfill a rider's request. | 
 | Confirmed Driver | The unique driver that a rider has confirmed to fulfill a request. | 
+| Profile | All the information about a user. It has their username, password, email and phone number. |
 
 
 
