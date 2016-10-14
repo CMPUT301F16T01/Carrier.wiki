@@ -23,7 +23,7 @@
 | Actors |Rider|
 | Goal |Rider is able to request a ride between two locations and are given visual indication that they have done so.|
 | Trigger | User initiates a ride request. |
-| Preconditions | None. |
+| Preconditions | Rider is logged in. |
 | Post conditions | The user is notified that their request has been made. |
 | Basic Flow | <ol><li>The user inputs a source location.</li><li>The user specifies a destination.</li><li>The user specifies a fare.</li></ol> |
 | Exceptions | &nbsp;&nbsp; 2.1 The rider specified a destination that is the same as the source location. <br>&nbsp;&nbsp; 2.2 Either source or destination is blank. <br>&nbsp;&nbsp; 3.1 The rider does not choose a fare. |
@@ -190,7 +190,7 @@
 | Actors | User |
 | Goal | Test to see if a username is unique. An email and phone number will be attached to the unique username |
 | Trigger | choosing to sign in |
-| Preconditions | none |
+| Preconditions |  |
 | Post conditions | on success, account is created |
 | Basic Flow | <ol><li>User enters username</li><li>System records username</li></ol> |
 | Exceptions | &nbsp;&nbsp; 2. system records username <br>&nbsp;&nbsp;  2.1 username is not unique <br>&nbsp;&nbsp; 2.2 System prompts user to enter username again|
@@ -244,7 +244,7 @@
 | Actors | Driver |
 | Goal | Driver sees search results, prioritized by proximity to the queried location. |
 | Trigger | Driver submits a search query based on their current location, or a different location of their choosing. |
-| Preconditions | None. |
+| Preconditions | Driver is logged in. |
 | Post conditions | The driver sees a list of zero to many search results, sorted in order of proximity to the location queried. |
 | Basic Flow | <ol><li>The driver inputs a location for the query.</li><li>The system returns a list of open requests, sorted in proximity to the queried location.</li></ol> |
 | Exceptions | 2 There are no open requests within range.<br>2.1 The system returns no search results. |
@@ -261,7 +261,7 @@
 | Actors | Driver |
 | Goal | Driver sees search results, prioritized by proximity to the driver's current location. |
 | Trigger | Driver submits a search query based on a keyword. |
-| Preconditions | None. |
+| Preconditions | Driver is logged in. |
 | Post conditions | The driver sees a list of zero to many search results matched to the queried keyword, sorted in order of proximity to the driver's current location. |
 | Basic Flow | <ol><li>The driver inputs a keyword for the query.</li><li>The system returns a list of open requests matched to the queried keyword, sorted in proximity to the driver's current location.</li></ol> |
 | Exceptions | 2 There are no open requests within range and/or there are no open requests that match the queried keyword.<br>2.1 The system returns no search results.  |
