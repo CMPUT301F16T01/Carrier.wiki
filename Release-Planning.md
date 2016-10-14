@@ -1,10 +1,10 @@
-[1. Project Timeline](#Project-Timeline)
+[1. Project Timeline](#project-timeline)
 
-[2. Use Cases for Project Part 4](Use-Cases-for-Project-Part-4)
+[2. Use Cases for Project Part 4](#use-cases-for-project-part-4)
 
-[3. Use Cases for Project Part 5](Use-Cases-for-Project-Part-5)
+[3. Use Cases for Project Part 5](#use-cases-for-project-part-5)
 
-[4. Additional Information](#Additional-Information)
+[4. Additional Information](#additional-information)
 
 # Project Timeline
 
@@ -27,6 +27,7 @@ Contingency: We have reading week and a week before project part five as a buffe
 * Meeting: Oct 26
 * Deadlines: PROJECT PART 3 (OCT 24, Mon)
 * Complete 5 use cases (for Project Part 4)
+* We all have a large number of midterms this week, so we've all agreed to work through the weekend.
 
 ### OCT 30 to NOV 05 week 4
 * Meeting: Nov 02
@@ -79,9 +80,9 @@ Contingency: We have reading week and a week before project part five as a buffe
 
 # Additional Information
 
-### Week of 17th to 21st (Meeting Oct 19)
+### Midterm Schedules for Team Members
 | Week | Mandy | Bennett | Kieter | Mike | Sarah |
-| --- | --- |
+| --- | --- | --- | --- | --- | --- |
 | 1 | 0 | 1 | 1 | 0 | 0 |
 | 2 | 2 | 0 | 0 | 0 | 1 |
 | 3 | 2 | 2 | 2 | 2 | 3 |
