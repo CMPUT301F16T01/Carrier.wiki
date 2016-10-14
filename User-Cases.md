@@ -171,7 +171,7 @@
 | Goal | See the status of a request |
 | Trigger | chooses a request to look at |
 | Preconditions | User is logged in and has made a request to see the status of |
-| Post conditions | none |
+| Post conditions | on success, status is displayed |
 | Basic Flow | <ol><li>User looks at request list</li><li>System displays icon showing the status</li><li>User clicks request</li><li>System displays text showing the status</li></ol> |
 | Exceptions | |
 | Constraints | |
@@ -202,12 +202,12 @@
 |---|---|
 | Use Case Name | editProfileInfo |
 | Description | As a user, I want to edit the contact information in my profile.  |
-| Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
-| Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
+| Actors | User |
+| Goal | Change profile information. |
+| Trigger | User clicks edit button. |
+| Preconditions | User is logged in. |
+| Post conditions | on success the information of the user is changed. |
+| Basic Flow | <ol><li>User enters information to change</li><li>System record information</li></ol> |
 | Exceptions | |
 | Constraints | |
 | Related | US 03.02.01 |
