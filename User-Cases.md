@@ -403,12 +403,12 @@
 |---|---|
 | Use Case Name | OfflineAcceptRequest |
 | Description | As a driver, I want to accept requests that will be sent once I get connectivity again. |
-| Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
-| Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
+| Actors | Driver |
+| Goal | Accept requests offline that will be sent once driver is back online. |
+| Trigger | The driver makes a request while offline, then goes back online. |
+| Preconditions | The rider is logged on and online. |
+| Post conditions | The request is marked as accepted by the driver. |
+| Basic Flow | <ol><li>The driver accepts a request.</li><li>The driver goes back online.</li><li>The system marks all requests waiting in the queue as accepted.</li></ol> |
 | Exceptions | |
 | Constraints | |
 | Related | US 08.04.01 |
@@ -423,33 +423,33 @@
 
 | Location #1 | |
 |---|---|
-| Use Case Name | |
-| Description | As a rider, I want to specify a start and end geo locations on a map for a request. |
-| Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
-| Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
-| Exceptions | |
-| Constraints | |
+| Use Case Name | RiderSetGeoLocationsForRequest |
+| Description | As a rider, I want to specify a start and end geo-locations on a map for a request. |
+| Actors | Rider |
+| Goal | A rider can select start and end geo-locations on a map when making a request. |
+| Trigger | The rider makes a request. |
+| Preconditions | The rider is logged in. |
+| Post conditions | A request is made. |
+| Basic Flow | <ol><li>The rider begins to make a request.</li><li>The rider selects a start geo-location for the request on a map.</li><li>The rider selects a end geo-location for the request on a map.</li><li>The rider submits the request.</li></ol> |
+| Exceptions | 3 The end geo-location is the same as the start geo-location<br>3.1 System throws an error.<br>3.2 System requires rider to choose a different end geo-location. |
+| Constraints | The start and end geo-locations for a request must be different. |
 | Related | US 10.01.01 |
 
 ---
 
 | Location #2 |  |
 |---|---|
-| Use Case Name | |
-| Description | As a driver, I want to view start and end geo locations on a map for a request. |
-| Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
+| Use Case Name | DriverViewGeoLocationsForRequest |
+| Description | As a driver, I want to view start and end geo-locations on a map for a request. |
+| Actors | Driver |
+| Goal | A driver can view start and end geo-locations on a map when they open a request to view. |
+| Trigger | The driver views a request. |
+| Preconditions | The driver is logged in. |
 | Post conditions | |
-| Basic Flow | <ol><li>item1</li><li>item2</li></ol> |
+| Basic Flow | <ol><li>The driver selects a request to view.</li><li>The driver views the start and end geo-locations for the request on a map.</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related | US  10.02.01|
+| Related | US  10.02.01 |
 
 ---
 
