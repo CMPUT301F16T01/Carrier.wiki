@@ -11,7 +11,7 @@ We have a pdf version [here] (https://github.com/CMPUT301F16T01/Carrier/blob/mas
 We used [ninjamock] (https://ninjamock.com/) to make our mockups.
 You have the choice of going to the website and clicking on the actual buttons or looking at a pdf.
 
-To get the pdf go [here](https://github.com/CMPUT301F16T01/Carrier/blob/master/docs/Mock%20Up.pdf)
+To get the pdf go [here](https://github.com/CMPUT301F16T01/Carrier/blob/master/docs/MockUpRevision.pdf)
 + There are little lines and numbers which indicate which buttons take you to which screens.
 
 To get clickable version from ninjamock I first need to share the project with you. I have shared it with Eddie.
@@ -19,6 +19,6 @@ To get clickable version from ninjamock I first need to share the project with y
 + Accept invite
 + Click log in or create account
 + Click Mandy Meindersma
-+ Click CARrier
++ Click CARrier Revision
 + Click the green preview button in the top right
 + Make sure you are on the first screen (leftmost one) and then you can start clicking your way around!
