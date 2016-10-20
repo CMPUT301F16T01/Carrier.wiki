@@ -26,7 +26,11 @@ Contingency: We have reading week and a week before project part five as a buffe
 ### OCT 23 to OCT 29 week 3
 * Meeting: Oct 26
 * Deadlines: PROJECT PART 3 (OCT 24, Mon)
-* Complete 5 use cases (for Project Part 4)
+* User Profile (Kieter + Mike)
+* Search Activity (Sarah)
+    * By Geolocation (bring up map dialogue?)
+    * By Keyword (enter in search box)
+*View request as Driver (Mandy)
 * We all have a large number of midterms this week, so we've all agreed to work through the weekend.
 
 ### OCT 30 to NOV 05 week 4
