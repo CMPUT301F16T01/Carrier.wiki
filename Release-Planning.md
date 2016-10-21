@@ -62,27 +62,27 @@ Contingency: We have reading week and a week before project part five as a buffe
 These are the use cases we have prioritized for this project part. 
 
 ### Requests
-+ US 01.01.01 - US 01.08.01
++ Requests #1 - #8
 
 ### Status
-+ US 02.01.01
++ Status #1
 
 ### User Profile
-+ US 03.01.01 - US 03.03.01
++ User Profile #1 - #3
 
 ### Location
-+ US 10.01.01 - US 10.02.01 
++ Location #1 - #2 
 
 ### Accepting
-+ US 05.01.01 - US 05.04.01
++ Accepting #1 - #4
 
 # Use Cases for Project Part 5
 
 ### Searching
-+ US 04.01.01 - US 04.02.01
++ Searching #1 - #2
 
-### Offline Behaviour
-+ US 08.01.01 - US 08.04.01 
+### Offline Behavior
++ Offline Behavior #1 - #3
 
 # Additional Information
 
