@@ -311,7 +311,7 @@
 | Preconditions | |
 | Post conditions | The driver is displayed a list of their confirmed requests. |
 | Basic Flow | <ol><li>Driver attempts to view confirmed requests</li><li>The driver views the list of confirmed requests.</li></ol> |
-| Exceptions | |
+| Exceptions | &nbsp;&nbsp;2.1. The driver has no confirmed requests <br>&nbsp;&nbsp; 2.2. The system displays a message informing the user they have no confirmed requests. |
 | Constraints | |
 | Related | US 05.03.01 |
 
@@ -398,7 +398,7 @@
 | Goal | Accept requests offline that will be sent once driver is back online. |
 | Trigger | The driver makes a request while offline, then goes back online. |
 | Preconditions | The rider is logged on and online. |
-| Post conditions | The request is marked as accepted by the driver. |
+| Post conditions | The request is marked as aeccepted by the driver. |
 | Basic Flow | <ol><li>The driver accepts a request.</li><li>The driver goes back online.</li><li>The system marks all requests waiting in the queue as accepted.</li></ol> |
 | Exceptions | |
 | Constraints | |
