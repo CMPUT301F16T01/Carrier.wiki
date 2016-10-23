@@ -92,9 +92,9 @@
 | Goal | To be able to access contact information of the driver who accepted the rider's request. |
 | Trigger | The rider navigates to a part of the app where the driver's contact information is contained. |
 | Preconditions | The driver has accepted the rider's request.|
-| Post conditions | The rider can see the driver's contact information and subsequently can call them or email them.|
+| Post conditions | The user contacts the driver via phone or email. |
 | Basic Flow | <ol><li>The rider opens the app and navigates to the driver's contact information.</li><li>Usre clicks on the way they want to contact the driver.</li><li>The driver is automatically contacted through the selected method.</li></ol> |
-| Exceptions | |
+| Exceptions | &nbsp;&nbsp;2.1 The system cannot find the contact information for either phone or email <br>&nbsp;&nbsp;2.2 The system greys out the option <br>&nbsp;&nbsp;2.3 User clicks a grayed out option <br>&nbsp;&nbsp;2.4 System displays message about lack of contact information   |
 | Constraints | |
 | Related | US 01.05.01, US 01.01.01 |
 
