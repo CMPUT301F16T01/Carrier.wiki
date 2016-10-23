@@ -294,7 +294,7 @@
 | Preconditions | The driver has pending requests to view. |
 | Post conditions |The driver is able to view the list of requests that they have a pending offer on. |
 | Basic Flow | <ol><li>Driver selects to view their pending requests.</li><li>Provide the driver with a list of requests that they have that are pending.</li></ol> |
-| Exceptions | |
+| Exceptions | &nbsp;&nbsp;2.1. The driver has no pending requests <br>&nbsp;&nbsp; 2.2. The system displays a message informing the user they have no pending requests. |
 | Constraints | |
 | Related | US 05.02.01 |
 
