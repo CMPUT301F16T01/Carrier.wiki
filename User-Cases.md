@@ -160,9 +160,9 @@
 | Description | As a rider or driver, I want to see the status of a request that I am involved in  |
 | Actors | User |
 | Goal | See the status of a request |
-| Trigger | chooses a request to look at |
+| Trigger | User chooses a request to look at |
 | Preconditions | User is logged in and has made a request to see the status of |
-| Post conditions | on success, status is displayed |
+| Post conditions | On success, status is displayed |
 | Basic Flow | <ol><li>User looks at request list</li><li>System displays icon showing the status</li><li>User clicks request</li><li>System displays text showing the status</li></ol> |
 | Exceptions | |
 | Constraints | |
@@ -180,11 +180,11 @@
 | Description | As a user, I want a profile with a unique username and my contact information. |
 | Actors | User |
 | Goal | Test to see if a username is unique. An email and phone number will be attached to the unique username |
-| Trigger | choosing to sign in |
+| Trigger | Choosing to sign in |
 | Preconditions |  |
-| Post conditions | on success, account is created |
-| Basic Flow | <ol><li>User enters username</li><li>System records username</li></ol> |
-| Exceptions | &nbsp;&nbsp; 2. system records username <br>&nbsp;&nbsp;  2.1 username is not unique <br>&nbsp;&nbsp; 2.2 System prompts user to enter username again|
+| Post conditions | On success, account is created |
+| Basic Flow | <ol><li>User enters username</li><li>System checks if username is unique</li><li>System records username</li></ol> |
+| Exceptions | &nbsp;&nbsp;  2.1 username is not unique. Prompt user that the username is not unique. Return to step 1.|
 | Constraints | |
 | Related | US 03.01.01 |
 ---
@@ -238,7 +238,7 @@
 | Preconditions | Driver is logged in. |
 | Post conditions | The driver sees a list of zero to many search results, sorted in order of proximity to the location queried. |
 | Basic Flow | <ol><li>The driver inputs a location for the query.</li><li>The system returns a list of open requests, sorted in proximity to the queried location.</li></ol> |
-| Exceptions | 2 There are no open requests within range.<br>2.1 The system returns no search results. |
+| Exceptions | &nbsp;&nbsp;2 There are no open requests within range.<br>&nbsp;&nbsp;2.1 The system returns no search results. <br>&nbsp;&nbsp; 2.3 The system continues normally. |
 | Constraints | Search results are limited by a range that is deemed "close enough" to the queried location. |
 | Related | US 04.01.01 |
 
@@ -255,7 +255,7 @@
 | Preconditions | Driver is logged in. |
 | Post conditions | The driver sees a list of zero to many search results matched to the queried keyword, sorted in order of proximity to the driver's current location. |
 | Basic Flow | <ol><li>The driver inputs a keyword for the query.</li><li>The system returns a list of open requests matched to the queried keyword, sorted in proximity to the driver's current location.</li></ol> |
-| Exceptions | 2 There are no open requests within range and/or there are no open requests that match the queried keyword.<br>2.1 The system returns no search results.  |
+| Exceptions | &nbsp;&nbsp;2 There are no open requests within range and/or there are no open requests that match the queried keyword.<br> &nbsp;&nbsp;2.1 The system returns no search results. <br>&nbsp;&nbsp;2.2 The system continues normally.  |
 | Constraints | Search results are limited by a range that is deemed "close enough" to the driver's current location. |
 | Related | US 04.02.01 |
 
@@ -291,7 +291,7 @@
 | Actors | Driver|
 | Goal |Provide a driver with a list of pending requests that they have accepted. |
 | Trigger | The driver requests to view their pending requests.|
-| Preconditions | |
+| Preconditions | the driver has pending requests to view. |
 | Post conditions | |
 | Basic Flow | <ol><li>Driver selects to view their pending requests.</li><li>Provide the driver with a list of requests that they have that are pending.</li></ol> |
 | Exceptions | |
@@ -305,7 +305,7 @@
 |---|---|
 | Use Case Name | DriverConfirmedRequests|
 | Description |As a driver, I want to see if my acceptance was accepted.  |
-| Actors | |
+| Actors | Driver |
 | Goal |Provide a driver with a way to see if their acceptance has been accepted by the rider.|
 | Trigger | The driver attempts to view their confirmed requests|
 | Preconditions | |
@@ -321,7 +321,7 @@
 |---|---|
 | Use Case Name | NotifyDriverOnConfirmation|
 | Description |As a driver, I want to be notified if my ride offer was accepted.  |
-| Actors | |
+| Actors | Driver|
 | Goal | The goal is to provide a driver with a notification when their ride has been confirmed. |
 | Trigger | Will occur when a rider confirms the driver in their request. |
 | Preconditions | A driver has accepted the a request|
