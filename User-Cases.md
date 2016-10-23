@@ -238,7 +238,7 @@
 | Preconditions | Driver is logged in. |
 | Post conditions | The driver sees a list of zero to many search results, sorted in order of proximity to the location queried. |
 | Basic Flow | <ol><li>The driver inputs a location for the query.</li><li>The system returns a list of open requests, sorted in proximity to the queried location.</li></ol> |
-| Exceptions | &nbsp;&nbsp;2 There are no open requests within range.<br>&nbsp;&nbsp;2.1 The system returns no search results. <br>&nbsp;&nbsp; 2.3 The system continues normally. |
+| Exceptions | &nbsp;&nbsp;2 There are no open requests within range.<br>&nbsp;&nbsp;2.1 The system returns no search results. <br>&nbsp;&nbsp;2.3 The system continues normally. |
 | Constraints | Search results are limited by a range that is deemed "close enough" to the queried location. |
 | Related | US 04.01.01 |
 
@@ -291,8 +291,8 @@
 | Actors | Driver|
 | Goal |Provide a driver with a list of pending requests that they have accepted. |
 | Trigger | The driver requests to view their pending requests.|
-| Preconditions | the driver has pending requests to view. |
-| Post conditions | |
+| Preconditions | The driver has pending requests to view. |
+| Post conditions |The driver is able to view the list of requests that they have a pending offer on. |
 | Basic Flow | <ol><li>Driver selects to view their pending requests.</li><li>Provide the driver with a list of requests that they have that are pending.</li></ol> |
 | Exceptions | |
 | Constraints | |
@@ -309,7 +309,7 @@
 | Goal |Provide a driver with a way to see if their acceptance has been accepted by the rider.|
 | Trigger | The driver attempts to view their confirmed requests|
 | Preconditions | |
-| Post conditions | |
+| Post conditions | The driver is displayed a list of their confirmed requests. |
 | Basic Flow | <ol><li>Driver attempts to view confirmed requests</li><li>The driver views the list of confirmed requests.</li></ol> |
 | Exceptions | |
 | Constraints | |
@@ -325,7 +325,7 @@
 | Goal | The goal is to provide a driver with a notification when their ride has been confirmed. |
 | Trigger | Will occur when a rider confirms the driver in their request. |
 | Preconditions | A driver has accepted the a request|
-| Post conditions | |
+| Post conditions | The driver is notified that they have been confirmed as the driver. |
 | Basic Flow | <ol><li>Driver accepts a request</li><li>Rider confirms the driver.</li><li>Driver is notified that they have been accepted as the driver by the rider.</li></ol> |
 | Exceptions | |
 | Constraints | |
