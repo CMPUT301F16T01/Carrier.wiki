@@ -94,7 +94,7 @@
 | Preconditions | The driver has accepted the rider's request.|
 | Post conditions | The user contacts the driver via phone or email. |
 | Basic Flow | <ol><li>The rider opens the app and navigates to the driver's contact information.</li><li>Usre clicks on the way they want to contact the driver.</li><li>The driver is automatically contacted through the selected method.</li></ol> |
-| Exceptions | &nbsp;&nbsp;2.1 The system cannot find the contact information for either phone or email <br>&nbsp;&nbsp;2.2 The system greys out the option <br>&nbsp;&nbsp;2.3 User clicks a grayed out option <br>&nbsp;&nbsp;2.4 System displays message about lack of contact information   |
+| Exceptions | &nbsp;&nbsp;2.1. The system cannot find the contact information for either phone or email <br>&nbsp;&nbsp;2.2. The system greys out the option <br>&nbsp;&nbsp;2.3. User clicks a grayed out option <br>&nbsp;&nbsp;2.4. System displays message about lack of contact information   |
 | Constraints | |
 | Related | US 01.05.01, US 01.01.01 |
 
@@ -111,7 +111,7 @@
 | Preconditions | |
 | Post conditions | On success, a fare estimate is displayed for the request |
 | Basic Flow | <ol><li>The rider enters a start and end location for their request</li><li>the system shows an estimate for the request</li></ol> |
-| Exceptions | &nbsp;&nbsp;1. Start and end location are the same. Prompt user that the source and destination are the same and that they need to change it, return to step 1. |
+| Exceptions | &nbsp;&nbsp;1.1. Start and end location are the same. <br>&nbsp;&nbsp;1.2. System informs user that the source and destination cannot be the same, return to step 1. |
 | Constraints | |
 | Related | US 01.06.01 |
 
@@ -143,7 +143,7 @@
 | Trigger | Rider looks at a request of theirs with acceptance(s) |
 | Preconditions | Rider has a request with one or more acceptances from drivers |
 | Post conditions | Rider has a request with a driver they've chosen to fulfill the request |
-| Basic Flow | <ol><li>System displays the list of drivers and their information to the user</li><li>Rider chooses one the the drivers for the request</li></ol> |
+| Basic Flow | <ol><li>System displays the list of drivers and their information to the user</li><li>Rider chooses one of the the drivers for the request</li></ol> |
 | Exceptions | |
 | Constraints | |
 | Related | US 01.08.01 |
@@ -275,7 +275,7 @@
 | Preconditions |  |
 | Post conditions | The request has been marked accepted by one driver.|
 | Basic Flow | <ol><li>Driver chooses to view open requests</li><li>Driver chooses a request to accept</li></ol> |
-| Exceptions | |
+| Exceptions | &nbsp;&nbsp;1.1. A user has already chosen a driver to fulfill a request <br>&nbsp;&nbsp;1.2. System notifies the driver this has occurred. <br>&nbsp;&nbsp; 1.3 System returns to an updated request list |
 | Constraints | |
 | Related | US 05.01.01 |
 
