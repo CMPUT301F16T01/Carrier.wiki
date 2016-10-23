@@ -19,14 +19,14 @@
 |Request #1|  |
 |---|---|
 | Use Case Name | RiderRequest|
-| Description |As a rider, I want to request rides between two locations.|
-| Actors |Rider|
-| Goal |Rider is able to request a ride between two locations and are given visual indication that they have done so.|
+| Description | As a rider, I want to request rides between two locations.|
+| Actors | Rider|
+| Goal | Rider is able to request a ride between two locations and are given visual indication that they have done so.|
 | Trigger | User initiates a ride request. |
 | Preconditions | Rider is logged in. |
 | Post conditions | The user is notified that their request has been made. |
 | Basic Flow | <ol><li>The user inputs a source location.</li><li>The user specifies a destination.</li><li>The user specifies a fare.</li></ol> |
-| Exceptions | &nbsp;&nbsp; 2.1 The rider specified a destination that is the same as the source location. <br>&nbsp;&nbsp; 2.2 Either source or destination is blank. <br>&nbsp;&nbsp; 3.1 The rider does not choose a fare. |
+| Exceptions | &nbsp;&nbsp; 2.1 The rider specified a destination that is the same as the source location.  Prompt user to enter valid destination and continue from step 2.<br>&nbsp;&nbsp; 2.2 Either source or destination is blank. Prompt user  and return to step 1 if the source is empty or return to step 2 if the destination is empty.  <br>&nbsp;&nbsp; 3.1 The rider does not choose a fare. Prompt user that they have not entered a fare and return to step 3.  |
 | Constraints | |
 | Related | US 01.01.01 |
 
@@ -41,7 +41,7 @@
 | Trigger | Rider chooses to see their Requests from their profile |
 | Preconditions | The user has requests open |
 | Post conditions | The rider sees a list of zero to many of their open requests |
-| Basic Flow | <ol><li>System displays list of open requests the user has.</li><li>item2</li></ol> |
+| Basic Flow | <ol><li>System displays list of open requests the user has.</li></ol> |
 | Exceptions | &nbsp;&nbsp;1. If the user has no open requests<br>&nbsp;&nbsp;1.1. System displays message in place of list indicating no open requests |
 | Constraints | Requests are user specific |
 | Extends | |
@@ -93,7 +93,7 @@
 | Trigger | The rider navigates to a part of the app where the driver's contact information is contained. |
 | Preconditions | The driver has accepted the rider's request.|
 | Post conditions | The rider can see the driver's contact information and subsequently can call them or email them.|
-| Basic Flow | <ol><li>The rider opens the app and navigates to the driver's contact information.</li></ol> |
+| Basic Flow | <ol><li>The rider opens the app and navigates to the driver's contact information.</li><li>Usre clicks on the way they want to contact the driver.</li><li>The driver is automatically contacted through the selected method.</li></ol> |
 | Exceptions | |
 | Constraints | |
 | Related | US 01.05.01, US 01.01.01 |
@@ -111,7 +111,7 @@
 | Preconditions | |
 | Post conditions | On success, a fare estimate is displayed for the request |
 | Basic Flow | <ol><li>The rider enters a start and end location for their request</li><li>the system shows an estimate for the request</li></ol> |
-| Exceptions | &nbsp;&nbsp;1. Start and end location are the same<br>&nbsp;&nbsp;1.1 System notifies user that the trip cannot be requested |
+| Exceptions | &nbsp;&nbsp;1. Start and end location are the same. Prompt user that the source and destination are the same and that they need to change it, return to step 1. |
 | Constraints | |
 | Related | US 01.06.01 |
 
@@ -124,10 +124,10 @@
 | Actors | Rider, Driver |
 | Goal | The rider is able to confirm the their ride is complete and can pay for their ride. |
 | Trigger | The driver confirms that the ride is completed. |
-| Preconditions | The driver has accepted the request that the rider has made and the driver completes the ride.|
+| Preconditions | The driver has accepted the request that the rider has made and the driver completes the ride. The rider is able to pay for the ride.|
 | Post conditions | Payment is enabled for the rider. |
 | Basic Flow | <ol><li>The rider confirms the completion of the ride.</li><li>The rider pays for the ride.</li></ol> |
-| Exceptions | &nbsp;&nbsp; 2.1 The rider is unable to pay for the ride.|
+| Exceptions | |
 | Constraints | |
 | Related | US 01.07.01 |
 
@@ -210,7 +210,7 @@
 | Use Case Name | getProfile |
 | Description | As a user, I want to, when a username is presented for a thing, retrieve and show its contact information. |
 | Actors | User |
-| Goal | Show a users profile. Profile includes username, email and password. |
+| Goal | Show a users profile. Profile includes username and email. |
 | Trigger | User sees a user name of rider or driver that they want more information about |
 | Preconditions | User is logged in and is able to see usernames for any reason |
 | Post conditions | on success, the information will be seen |
