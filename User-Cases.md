@@ -25,10 +25,10 @@
 | Trigger | User initiates a ride request. |
 | Preconditions | Rider is logged in. |
 | Post conditions | The user is notified that their request has been made. |
-| Basic Flow | <ol><li>The user inputs a source location.</li><li>The user specifies a destination.</li><li>The user specifies a fare.</li></ol> |
+| Basic Flow | <ol><li>The user inputs a source location.</li><li>The user specifies a destination.</li><li>The user chooses to specify a fare that is different than the estimated fare.</li></ol> |
 | Exceptions | &nbsp;&nbsp; 2.1 The rider specified a destination that is the same as the source location.  Prompt user to enter valid destination and continue from step 2.<br>&nbsp;&nbsp; 2.2 Either source or destination is blank. Prompt user  and return to step 1 if the source is empty or return to step 2 if the destination is empty.  <br>&nbsp;&nbsp; 3.1 The rider does not choose a fare. Prompt user that they have not entered a fare and return to step 3.  |
 | Constraints | |
-| Related | US 01.01.01 |
+| Related | US 01.01.01, US 01.06.01 |
 
 ---
 
@@ -108,10 +108,10 @@
 | Actors | Rider |
 | Goal | Rider sees a fair estimate for their request |
 | Trigger | Rider initializes a request between two locations |
-| Preconditions | |
+| Preconditions |The start and end location are different. |
 | Post conditions | On success, a fare estimate is displayed for the request |
 | Basic Flow | <ol><li>The rider enters a start and end location for their request</li><li>the system shows an estimate for the request</li></ol> |
-| Exceptions | &nbsp;&nbsp;1.1. Start and end location are the same. <br>&nbsp;&nbsp;1.2. System informs user that the source and destination cannot be the same, return to step 1. |
+| Exceptions |  |
 | Constraints | |
 | Related | US 01.06.01 |
 
