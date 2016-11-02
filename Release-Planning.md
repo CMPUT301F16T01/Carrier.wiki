@@ -62,21 +62,21 @@ Contingency: We have reading week and a week before project part five as a buffe
 These are the use cases we have prioritized for this project part. 
 
 ### Requests
-**+ Requests #1**
-**+ #2**
++ **Requests #1**
++ **#2**
 + #3
-**+ #4**
++ **#4**
 + #5
-**+ #6**
++ **#6**
 + #7
 + #8
 
 ### Status
-**+ Status #1**
++ **Status #1**
 
 ### User Profile
-**+ User Profile #1**
-**+ #2**
++ **User Profile #1**
++ **#2**
 + #3
 
 ### Location
