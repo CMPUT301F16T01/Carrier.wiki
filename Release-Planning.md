@@ -62,40 +62,43 @@ Contingency: We have reading week and a week before project part five as a buffe
 These are the use cases we have prioritized for this project part. 
 
 ### Requests
-+ **Requests #1**
++ **#1**
 + **#2**
-+ #3
++ _#3_
 + **#4**
-+ #5
++ _#5_
 + **#6**
 + #7
 + #8
 
 ### Status
-+ **Status #1**
++ **#1**
 
 ### User Profile
-+ **User Profile #1**
++ **#1**
 + **#2**
-+ #3
++ _#3_
 
 ### Location
-+ Location #1
-+ #2 
++ _#1_
++ _#2_ 
 
 ### Accepting
-+ Accepting #1 
-+ #2
++ _#1_ 
++ _#2_
 + #3
-+ #4
++ _#4_
+
+### Searching
++ _#1_
++ _#2_
 
 # Use Cases for Project Part 5
 
-### Searching
-+ Searching #1 - #2
-
 ### Offline Behavior
-+ Offline Behavior #1 - #3
++ #1
++ #2
++ #3
 
 # Additional Information
 
