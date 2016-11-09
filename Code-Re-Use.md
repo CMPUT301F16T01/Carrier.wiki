@@ -37,7 +37,7 @@ Format:
 | |Source: [How to pass data from 2nd activity to 1st activity when pressed back?](http://stackoverflow.com/questions/14292398/how-to-pass-data-from-2nd-activity-to-1st-activity-when-pressed-back-android)|
 | |Author: ρяσѕρєя K|
 | |Retrieved on: November 7th, 2016|
-|2|**onCreate**|
+|2|**onCreate, onStart, onStop**|
 | |Source: [Getting the last known location](https://developer.android.com/training/location/retrieve-current.html)|
 | |Author: Android Developer Docs|
 | | Retrieved on: November 9th, 2016|
