@@ -28,3 +28,12 @@ Format:
 | |Source: [How to pass data from 2nd activity to 1st activity when pressed back?](http://stackoverflow.com/questions/14292398/how-to-pass-data-from-2nd-activity-to-1st-activity-when-pressed-back-android)|
 | |Author: ρяσѕρєя K|
 | |Retrieved on: November 7th, 2016|
+
+---
+
+||**SetLocationsActivity**|
+|---|---|
+|1|**onActivityResult**|
+| |Source: [How to pass data from 2nd activity to 1st activity when pressed back?](http://stackoverflow.com/questions/14292398/how-to-pass-data-from-2nd-activity-to-1st-activity-when-pressed-back-android)|
+| |Author: ρяσѕρєя K|
+| |Retrieved on: November 7th, 2016|
