@@ -24,3 +24,7 @@ Format:
 | |Source: [Continuously increase integer value as the button is pressed](http://stackoverflow.com/questions/7938516/continuously-increase-integer-value-as-the-button-is-pressed)|
 | |Author: Yar|
 | |Retrieved on: November 5th, 2016|
+|2|**onActivityResult**|
+| |Source: [How to pass data from 2nd activity to 1st activity when pressed back?](http://stackoverflow.com/questions/14292398/how-to-pass-data-from-2nd-activity-to-1st-activity-when-pressed-back-android)|
+| |Author: ρяσѕρєя K|
+| |Retrieved on: November 7th, 2016|
