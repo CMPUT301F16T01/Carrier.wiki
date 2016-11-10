@@ -18,6 +18,14 @@ Format:
 
 ---
 
+||**MainActivity**|
+|---|---|
+|1|**onRequestPermissionsResult, checkPermissions**|
+| |Source: [Requesting Permissions at Run Time](https://developer.android.com/training/permissions/requesting.html)|
+| |Author: Android Developer Docs|
+
+---
+
 ||**MakeRequestActivity**|
 |---|---|
 |1|**MakeRequestActivity Class**|
@@ -41,11 +49,15 @@ Format:
 | |Source: [Getting the last known location](https://developer.android.com/training/location/retrieve-current.html)|
 | |Author: Android Developer Docs|
 | | Retrieved on: November 9th, 2016|
-|3|**onRequestPermissionsResult, checkPermissions**|
+|3|**onRequestPermissionsResult|
 | |Source: [Requesting Permissions at Run Time](https://developer.android.com/training/permissions/requesting.html)|
 | |Author: Android Developer Docs|
 | |Retrieved on: November 9th, 2016|
 |4|**onConnected, longPressHelper**|
 | |Source: [OSMDroidBonuspack Tutorial_0](https://github.com/MKergall/osmbonuspack/wiki/Tutorial_0)|
 | |Author: MKergall|
+| |Retrieved on: November 9th, 2016|
+|5|**getCurrentLocation**|
+| |Source: [Maps Permissions](http://stackoverflow.com/questions/37986082/android-googlemaps-mylocation-permission)|
+| |Author: antonio|
 | |Retrieved on: November 9th, 2016|
