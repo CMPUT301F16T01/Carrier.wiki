@@ -45,3 +45,7 @@ Format:
 | |Source: [Requesting Permissions at Run Time](https://developer.android.com/training/permissions/requesting.html)|
 | |Author: Android Developer Docs|
 | |Retrieved on: November 9th, 2016|
+|4|**onConnected, longPressHelper**|
+| |Source: [OSMDroidBonuspack Tutorial_0](https://github.com/MKergall/osmbonuspack/wiki/Tutorial_0)|
+| |Author: MKergall|
+| |Retrieved on: November 9th, 2016|
