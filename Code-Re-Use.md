@@ -41,7 +41,7 @@ Format:
 | |Source: [Getting the last known location](https://developer.android.com/training/location/retrieve-current.html)|
 | |Author: Android Developer Docs|
 | | Retrieved on: November 9th, 2016|
-|3|**onRequestPermissionsResult, checkPermissions, onConnected**|
+|3|**onRequestPermissionsResult, checkPermissions**|
 | |Source: [Requesting Permissions at Run Time](https://developer.android.com/training/permissions/requesting.html)|
 | |Author: Android Developer Docs|
 | |Retrieved on: November 9th, 2016|
