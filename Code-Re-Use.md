@@ -61,3 +61,12 @@ Format:
 | |Source: [Maps Permissions](http://stackoverflow.com/questions/37986082/android-googlemaps-mylocation-permission)|
 | |Author: antonio|
 | |Retrieved on: November 9th, 2016|
+
+---
+
+||**ViewLocationsActivity**|
+|---|---|
+|1|**getAddress**|
+| |Source: [osmdroid bonus pack reverse geolocation](http://stackoverflow.com/questions/26217983/osmdroid-bonus-pack-reverse-geolocation)|
+| |Author: cristina|
+| |Retrieved on: November 11th, 2016|
