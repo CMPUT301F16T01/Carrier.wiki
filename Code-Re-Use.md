@@ -49,7 +49,7 @@ Format:
 | |Source: [Getting the last known location](https://developer.android.com/training/location/retrieve-current.html)|
 | |Author: Android Developer Docs|
 | | Retrieved on: November 9th, 2016|
-|3|**onRequestPermissionsResult|
+|3|**onRequestPermissionsResult**|
 | |Source: [Requesting Permissions at Run Time](https://developer.android.com/training/permissions/requesting.html)|
 | |Author: Android Developer Docs|
 | |Retrieved on: November 9th, 2016|
@@ -61,12 +61,7 @@ Format:
 | |Source: [Maps Permissions](http://stackoverflow.com/questions/37986082/android-googlemaps-mylocation-permission)|
 | |Author: antonio|
 | |Retrieved on: November 9th, 2016|
-
----
-
-||**ViewLocationsActivity**|
-|---|---|
-|1|**getAddress**|
+|6|**getAddress**|
 | |Source: [osmdroid bonus pack reverse geolocation](http://stackoverflow.com/questions/26217983/osmdroid-bonus-pack-reverse-geolocation)|
 | |Author: cristina|
 | |Retrieved on: November 11th, 2016|
