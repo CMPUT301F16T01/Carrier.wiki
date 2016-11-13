@@ -78,3 +78,12 @@ Format:
 | |Source: [OSMBonuspack RoadManager NetworkOnMainThreadException](http://stackoverflow.com/questions/38539637/osmbonuspack-roadmanager-networkonmainthreadexception)|
 | |Author: yubaraj poudel|
 | |Retrieved on: November 10th, 2016|
+
+---
+
+||**FareCalculator**|
+|---|---|
+|1|**getEstimate**|
+| |Source: http://www.ridesharingdriver.com/how-much-does-uber-cost-uber-fare-estimator/|
+| |Author: Dough|
+| |Retrieved on: November 1st, 2016|
