@@ -65,3 +65,16 @@ Format:
 | |Source: [osmdroid bonus pack reverse geolocation](http://stackoverflow.com/questions/26217983/osmdroid-bonus-pack-reverse-geolocation)|
 | |Author: cristina|
 | |Retrieved on: November 11th, 2016|
+
+---
+
+||**ViewLocationsActivity**|
+|---|---|
+|1|**Class**|
+| |Source: [OSMDroidBonuspack Tutorial_0](https://github.com/MKergall/osmbonuspack/wiki/Tutorial_0)|
+| |Author: MKergall|
+| |Retrieved on: November 9th, 2016|
+|2|**Class**|
+| |Source: [OSMBonuspack RoadManager NetworkOnMainThreadException](http://stackoverflow.com/questions/38539637/osmbonuspack-roadmanager-networkonmainthreadexception)|
+| |Author: yubaraj poudel|
+| |Retrieved on: November 10th, 2016|
