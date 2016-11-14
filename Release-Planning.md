@@ -1,10 +1,6 @@
 [1. Project Timeline](#project-timeline)
 
-[2. Use Cases for Project Part 4](#use-cases-for-project-part-4)
-
-[3. Use Cases for Project Part 5](#use-cases-for-project-part-5)
-
-[4. Additional Information](#additional-information)
+[2. Additional Information](#additional-information)
 
 # Project Timeline
 
