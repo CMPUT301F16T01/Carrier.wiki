@@ -43,6 +43,8 @@ Contingency: We have reading week and a week before project part five as a buffe
 * Complete 5 use cases (for Project Part 4)
 * Contingency: This is a "catch up and get ahead" week, where we will address missed use cases and try to do future ones if we have run out of time
 
+---
+
 ### UPDATED AS OF NOVEMBER 13TH 2016
 ### NOV 13 to NOV 19 week 6
 * Meeting: Nov 16
@@ -69,48 +71,6 @@ Contingency: We have reading week and a week before project part five as a buffe
 ### NOV 27 to DEC 03 week 8
 * Meeting: **no meeting**
 * Deadlines: **PROJECT PART 5** (NOV 28, Mon)
-
-# Use Cases for Project Part 4
-These are the use cases we have prioritized for this project part. 
-
-### Requests
-+ **#1**
-+ **#2**
-+ _#3_
-+ **#4**
-+ _#5_
-+ **#6**
-+ #7
-+ #8
-
-### Status
-+ **#1**
-
-### User Profile
-+ **#1**
-+ **#2**
-+ _#3_
-
-### Location
-+ _#1_
-+ _#2_ 
-
-### Accepting
-+ _#1_ 
-+ _#2_
-+ #3
-+ _#4_
-
-### Searching
-+ _#1_
-+ _#2_
-
-# Use Cases for Project Part 5
-
-### Offline Behavior
-+ #1
-+ #2
-+ #3
 
 # Additional Information
 
