@@ -49,7 +49,9 @@ Contingency: We have reading week and a week before project part five as a buffe
 ### NOV 13 to NOV 19 week 6
 * Meeting: Nov 16
 * Deadlines: PROJECT PART 4 (NOV 14, Mon)
-* Complete 6 use cases (final ones)
+* Make sure the updating of the screen shows up (listeners and what not)
+* Make sure tests are up to date
+* Complete 8 use cases (final ones)
     - Requests
         - US 01.05.01 - As a rider, I want to be able to phone or email the driver who accepted a request.
         - US 01.07.01 - As a rider, I want to confirm the completion of a request and enable payment.
@@ -61,11 +63,17 @@ Contingency: We have reading week and a week before project part five as a buffe
         - US 08.02.01 - As a rider, I want to see requests that I have made while offline.
         - US 08.03.01 - As a rider, I want to make requests that will be sent once I get connectivity again.
         - US 08.04.01 - As a driver, I want to accept requests that will be sent once I get connectivity again.
+    - Accepting (Needs more testing)
+        - US 05.03.01 - As a driver, I want to see if my acceptance was confirmed.
+        - US 05.04.01 - As a driver, I want to be notified if my ride offer was accepted
 
 ### NOV 20 to NOV 26 week 7
 * Meeting: Nov 23
 * All use cases should be complete or caught up on immediately.
 * This week is for refactoring and polishing our code. 
+* Java doc and GH pages
+* Make sure all tests pass
+* get friends to try it out and attempt to break it
 * We will also be preparing the demo for our app. 
 
 ### NOV 27 to DEC 03 week 8
