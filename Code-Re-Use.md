@@ -141,3 +141,12 @@ Format:
 | |Source: [OSMBonuspack RoadManager NetworkOnMainThreadException](http://stackoverflow.com/questions/38539637/osmbonuspack-roadmanager-networkonmainthreadexception)|
 | |Author: yubaraj poudel|
 | |Retrieved on: November 10th, 2016|
+
+---
+
+||**Manifest**|
+|---|---|
+|1|**Manifest**|
+| |Source: [Do not allow landscape mode](http://stackoverflow.com/questions/18189705/how-to-disable-rotating-to-landscape-mode)|
+| |Author: TronicZomB|
+| |Retrieved on: November 13th, 2016|
