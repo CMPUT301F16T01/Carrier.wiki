@@ -47,6 +47,27 @@ Contingency: We have reading week and a week before project part five as a buffe
 * Meeting: Nov 16
 * Deadlines: PROJECT PART 4 (NOV 14, Mon)
 * Complete 6 use cases (final ones)
+- Requests
+-  US 01.05.01
+-  As a rider, I want to be able to phone or email the driver who accepted a request.
+-  US 01.07.01
+-  As a rider, I want to confirm the completion of a request and enable payment.
+-  US 01.08.01
+-  As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
+- Searching
+-  US 04.01.01
+-  As a driver, I want to browse and search for open requests by geo-location.
+
+
+Offline behavior
+US 08.01.01
+As an driver, I want to see requests that I already accepted while offline.
+US 08.02.01
+As a rider, I want to see requests that I have made while offline.
+US 08.03.01
+As a rider, I want to make requests that will be sent once I get connectivity again.
+US 08.04.01
+As a driver, I want to accept requests that will be sent once I get connectivity again.
 
 ### NOV 20 to NOV 26 week 7
 * Meeting: Nov 23
