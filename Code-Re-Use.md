@@ -150,3 +150,13 @@ Format:
 | |Source: [Do not allow landscape mode](http://stackoverflow.com/questions/18189705/how-to-disable-rotating-to-landscape-mode)|
 | |Author: TronicZomB|
 | |Retrieved on: November 13th, 2016|
+
+
+---
+
+||**Rider/DriverViewRequestActivity**|
+|---|---|
+|1|**getView**|
+| |Source: [Adding "..." at the end of a textview if it is too long](http://stackoverflow.com/questions/8616631/textview-cuts-off-text-when-it-is-long-enough)|
+| |Author: Santhosh Shettigar|
+| |Retrieved on: November 13th, 2016|
