@@ -9,10 +9,41 @@ Format:
 
 ---
 
-||Help and Legend|
+||**ConnectionChecker**|
 |---|---|
-|1|XML|
-| |Source: http://stackoverflow.com/questions/19362762/android-textview-drawable-how-to-change-padding-between-drawable-and-text|
+|1|**ConnectionChecker**|
+| |Source: [Determining and Monitoring the Connectivity Status](https://goo.gl/oximGj)|
+| |Author: Android Dev Docs|
+| |Retrieved on: November 13, 2016|
+
+---
+
+||**DriverViewRequestActivity**|
+|---|---|
+|1|**getRoadAsync, UpdateRoadTask**|
+| |Source: [OSMDroidBonuspack Tutorial_0](https://github.com/MKergall/osmbonuspack/wiki/Tutorial_0)|
+| |Author: MKergall|
+| |Retrieved on: November 9th, 2016|
+|2|**getRoadAsync, UpdateRoadTask**|
+| |Source: [OSMBonuspack RoadManager NetworkOnMainThreadException](http://stackoverflow.com/questions/38539637/osmbonuspack-roadmanager-networkonmainthreadexception)|
+| |Author: yubaraj poudel|
+| |Retrieved on: November 10th, 2016|
+
+---
+
+||**FareCalculator**|
+|---|---|
+|1|**getEstimate**|
+| |Source: [How much does Uber cost? Uber fare estimator](https://goo.gl/qosloV)|
+| |Author: Dough|
+| |Retrieved on: November 1st, 2016|
+
+--- 
+
+||**Help and Legend**|
+|---|---|
+|1|**XML**|
+| |Source: [Android: Textview drawable how to change padding between drawable and text?](https://goo.gl/rwJLOy)|
 | |Author: ssantos|
 | |Retrieved on: November 2nd, 2016|
 
@@ -21,14 +52,15 @@ Format:
 ||**MainActivity**|
 |---|---|
 |1|**onRequestPermissionsResult, checkPermissions**|
-| |Source: [Requesting Permissions at Run Time](https://developer.android.com/training/permissions/requesting.html)|
-| |Author: Android Developer Docs|
+| |Source: [Requesting Permissions at Run Time](https://goo.gl/9FTnEL)|
+| |Author: Android Dev Docs|
+| |Retrieved on: November 9th, 2016|
 
 ---
 
 ||**MakeRequestActivity**|
 |---|---|
-|1|**MakeRequestActivity Class**|
+|1|**MakeRequestActivity**|
 | |Source: [Continuously increase integer value as the button is pressed](http://stackoverflow.com/questions/7938516/continuously-increase-integer-value-as-the-button-is-pressed)|
 | |Author: Yar|
 | |Retrieved on: November 5th, 2016|
@@ -36,6 +68,37 @@ Format:
 | |Source: [How to pass data from 2nd activity to 1st activity when pressed back?](http://stackoverflow.com/questions/14292398/how-to-pass-data-from-2nd-activity-to-1st-activity-when-pressed-back-android)|
 | |Author: ρяσѕρєя K|
 | |Retrieved on: November 7th, 2016|
+
+---
+
+||**MockFareCalculator**|
+|---|---|
+|1|**getEstimate**|
+| |Source: [Java Generate Random Number Between Two Given Values [duplicate]](https://goo.gl/mpm34N)|
+| |Author: user2512642|
+| |Retrieved on: October 31st, 2016|
+
+---
+
+||**RiderRequestActivity**|
+|---|---|
+|1|**getRoadAsync, UpdateRoadTask**|
+| |Source: [OSMDroidBonuspack Tutorial_0](https://github.com/MKergall/osmbonuspack/wiki/Tutorial_0)|
+| |Author: MKergall|
+| |Retrieved on: November 9th, 2016|
+|2|**getRoadAsync, UpdateRoadTask**|
+| |Source: [OSMBonuspack RoadManager NetworkOnMainThreadException](http://stackoverflow.com/questions/38539637/osmbonuspack-roadmanager-networkonmainthreadexception)|
+| |Author: yubaraj poudel|
+| |Retrieved on: November 10th, 2016|
+
+---
+
+||**SearchActivity**|
+|---|---|
+|1|**searchByKeyword**|
+| |Source: [Dialogs](https://goo.gl/6AAnXP)|
+| |Author: Android Dev Docs|
+| |Retrieved on: October 28th, 2016|
 
 ---
 
@@ -70,20 +133,11 @@ Format:
 
 ||**ViewLocationsActivity**|
 |---|---|
-|1|**Class**|
+|1|**ViewLocationsActivity**|
 | |Source: [OSMDroidBonuspack Tutorial_0](https://github.com/MKergall/osmbonuspack/wiki/Tutorial_0)|
 | |Author: MKergall|
 | |Retrieved on: November 9th, 2016|
-|2|**Class**|
+|2|**ViewLocationsActivity**|
 | |Source: [OSMBonuspack RoadManager NetworkOnMainThreadException](http://stackoverflow.com/questions/38539637/osmbonuspack-roadmanager-networkonmainthreadexception)|
 | |Author: yubaraj poudel|
 | |Retrieved on: November 10th, 2016|
-
----
-
-||**FareCalculator**|
-|---|---|
-|1|**getEstimate**|
-| |Source: http://www.ridesharingdriver.com/how-much-does-uber-cost-uber-fare-estimator/|
-| |Author: Dough|
-| |Retrieved on: November 1st, 2016|
