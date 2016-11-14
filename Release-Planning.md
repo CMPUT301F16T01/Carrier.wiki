@@ -1,8 +1,10 @@
-[1. Project Timeline](#project-timeline)
+[1. Project Timeline Part 4](#project-timeline-Part-4)
 
-[2. Additional Information](#additional-information)
+[2. Project Timeline Part 5](#project-timeline-Part-5)
 
-# Project Timeline
+[3. Additional Information](#additional-information)
+
+# Project Timeline Part 4
 
 Plan: Address a certain number of use cases every week.
 
@@ -40,6 +42,7 @@ Contingency: We have reading week and a week before project part five as a buffe
 * Contingency: This is a "catch up and get ahead" week, where we will address missed use cases and try to do future ones if we have run out of time
 
 ---
+# Project Timeline Part 5
 
 ### UPDATED AS OF NOVEMBER 13TH 2016
 ### NOV 13 to NOV 19 week 6
