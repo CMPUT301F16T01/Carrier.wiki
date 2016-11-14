@@ -1,6 +1,6 @@
-[1. Project Timeline Part 4](#project-timeline-Part-4)
+[1. Project Timeline Part 4](#project-timeline-part-4)
 
-[2. Project Timeline Part 5](#project-timeline-Part-5)
+[2. Project Timeline Part 5](#project-timeline-part-5)
 
 [3. Additional Information](#additional-information)
 
