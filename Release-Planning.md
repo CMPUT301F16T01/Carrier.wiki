@@ -50,7 +50,7 @@ Contingency: We have reading week and a week before project part five as a buffe
 * Deadlines: PROJECT PART 4 (NOV 14, Mon)
 * Make sure the updating of the screen shows up (listeners and what not)
 * Make sure tests are up to date
-* Complete 8 use cases (final ones)
+* Complete 15 use cases, bolded ones have been completed.
     - Requests
         - US 01.05.01 - As a rider, I want to be able to phone or email the driver who accepted a request.
         - US 01.07.01 - As a rider, I want to confirm the completion of a request and enable payment.
@@ -65,6 +65,13 @@ Contingency: We have reading week and a week before project part five as a buffe
     - Accepting (Needs more testing)
         - US 05.03.01 - As a driver, I want to see if my acceptance was confirmed.
         - US 05.04.01 - As a driver, I want to be notified if my ride offer was accepted
+
+    - Surprise (Requirements cluster 2)
+        - US 1.09.01 - As a rider, I should see a description of the driver's vehicle.
+        - US 03.04.01 - As a driver, in my profile I can provide details about the vehicle I drive.
+        - US 04.03.01 - As a driver, I should be able filter request searches by price per KM and price.
+        - **US 04.04.01 - As a driver, I should be able to see the addresses of the requests.**
+        - US 04.05.01 - As a driver, I should be able to search by address or nearby an address.
 
 ### NOV 20 to NOV 26 week 7
 * Meeting: Nov 23
