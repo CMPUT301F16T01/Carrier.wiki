@@ -151,7 +151,7 @@
 ---
 
 
-|Request #9|  **added November 14th |
+|Request #9|  **added half way through project timeline |
 |---|---|
 | Use Case Name | RiderViewsCarDescription |
 | Description | As a rider, I should see a description of the driver's vehicle. |
@@ -164,9 +164,6 @@
 | Exceptions | |
 | Constraints | |
 | Related | US 01.09.01 |
-
-
-
 
 ---
 
@@ -241,7 +238,7 @@
 
 ---
 
-|User Profile #4|  **added November 14th|
+|User Profile #4|  **added half way through project timeline |
 |---|---|
 | Use Case Name | setCarDetails |
 | Description | As a driver, in my profile I can provide details about the vehicle I drive. |
@@ -297,7 +294,7 @@
 
 ---
 
-|Searching #3|  |
+|Searching #3| **added half way through project timeline |
 |---|---|
 | Use Case Name | SearchRequestsByPrice |
 | Description | As a driver, I should be able filter request searches by price per KM and price. |
@@ -313,7 +310,7 @@
 
 ---
 
-|Searching #4|  |
+|Searching #4| **added half way through project timeline |
 |---|---|
 | Use Case Name | SeeAddress |
 | Description | As a driver, I should be able to see the addresses of the requests. |
@@ -329,7 +326,7 @@
 
 ---
 
-|Searching #5|  |
+|Searching #5| **added half way through project timeline |
 |---|---|
 | Use Case Name | SearchRequestsByAddress |
 | Description | As a driver, I should be able to search by address or nearby an address. |
