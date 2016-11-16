@@ -150,6 +150,29 @@
 
 ---
 
+
+|Request #9|  |
+|---|---|
+| Use Case Name | RiderViewsCarDescription |
+| Description | As a rider, I should see a description of the driver's vehicle. |
+| Actors | Rider, 1 or more drivers |
+| Goal | Rider views driver's car details |
+| Trigger | Rider looks at a request of theirs with acceptance(s) |
+| Preconditions | Rider has a request with one or more acceptances from drivers |
+| Post conditions | Rider has seen driver's car details |
+| Basic Flow | <ol><li>System displays the list of drivers and their information to the user</li></ol> |
+| Exceptions | |
+| Constraints | |
+| Related | US 01.09.01 |
+
+
+US 1.09.01 (added 2016-11-14)
+
+
+
+
+---
+
 [Top](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications#)
 
 ## Status
