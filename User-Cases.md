@@ -297,6 +297,55 @@
 
 ---
 
+|Searching #3|  |
+|---|---|
+| Use Case Name | SearchRequestsByPrice |
+| Description | As a driver, I should be able filter request searches by price per KM and price. |
+| Actors | Driver |
+| Goal | Driver sees search results, prioritized by price per KM and price. |
+| Trigger | Driver submits a search query based on a double. |
+| Preconditions | Driver is logged in. |
+| Post conditions | The driver sees a list of zero to many search results queried by double, sorted in order of price. |
+| Basic Flow | <ol><li>The driver inputs a double for the query.</li><li>The system returns a list of open requests matched to the queried double, sorted in proximity to price.</li></ol> |
+| Exceptions | &nbsp;&nbsp;2 There are no open requests within range<br> &nbsp;&nbsp;2.1 The system returns no search results. <br>&nbsp;&nbsp;2.2 The system continues normally.  |
+| Constraints |  |
+| Related | US 04.03.01 |
+
+---
+
+|Searching #4|  |
+|---|---|
+| Use Case Name | SeeAddress |
+| Description | As a driver, I should be able to see the addresses of the requests. |
+| Actors | Driver |
+| Goal | Driver sees address |
+| Trigger | Driver Views Request |
+| Preconditions | Driver is logged in. |
+| Post conditions | Driver sees location |
+| Basic Flow | <ol><li>Driver clicks request to view it</li><li>System shows addresses</li></ol> |
+| Exceptions |  |
+| Constraints |  |
+| Related | US 04.04.01 |
+
+---
+
+|Searching #5|  |
+|---|---|
+| Use Case Name | SearchRequestsByAddress |
+| Description | As a driver, I should be able to search by address or nearby an address. |
+| Actors | Driver |
+| Goal | Driver sees search results, prioritized by proximity to the driver's queried address. |
+| Trigger | Driver submits a search query based on an address. |
+| Preconditions | Driver is logged in. |
+| Post conditions | The driver sees a list of zero to many search results matched to the queried address, sorted in order of proximity to the driver's queried address. |
+| Basic Flow | <ol><li>The driver inputs an address for the query.</li><li>The system returns a list of open requests matched to the queried address, sorted in proximity to the driver's queried address.</li></ol> |
+| Exceptions | &nbsp;&nbsp;2 There are no open requests within range and/or there are no open requests that match the queried address.<br> &nbsp;&nbsp;2.1 The system returns no search results. <br>&nbsp;&nbsp;2.2 The system continues normally.  |
+| Constraints | Search results are limited by a range that is deemed "close enough" to the driver's queried address. |
+| Related | US 04.05.01 |
+
+
+---
+
 [Top](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications#)
 
 ## Accepting
