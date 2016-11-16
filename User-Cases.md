@@ -151,7 +151,7 @@
 ---
 
 
-|Request #9|  |
+|Request #9|  **added November 14th |
 |---|---|
 | Use Case Name | RiderViewsCarDescription |
 | Description | As a rider, I should see a description of the driver's vehicle. |
@@ -160,13 +160,10 @@
 | Trigger | Rider looks at a request of theirs with acceptance(s) |
 | Preconditions | Rider has a request with one or more acceptances from drivers |
 | Post conditions | Rider has seen driver's car details |
-| Basic Flow | <ol><li>System displays the list of drivers and their information to the user</li></ol> |
+| Basic Flow | <ol><li>User clicks on driver username</li><li>System displays the list of drivers and their information to the user</li></ol> |
 | Exceptions | |
 | Constraints | |
 | Related | US 01.09.01 |
-
-
-US 1.09.01 (added 2016-11-14)
 
 
 
@@ -241,6 +238,22 @@ US 1.09.01 (added 2016-11-14)
 | Exceptions | |
 | Constraints | |
 | Related | US 03.03.01 |
+
+---
+
+|User Profile #4|  **added November 14th|
+|---|---|
+| Use Case Name | setCarDetails |
+| Description | As a driver, in my profile I can provide details about the vehicle I drive. |
+| Actors | User |
+| Goal | Save information about a drivers vehicle and then show information about drivers vehicle. |
+| Trigger | User sees a user name of driver and want more information about their vehicle |
+| Preconditions | User is logged in and is able to see usernames for drivers for any reason |
+| Post conditions | on success, the information will be seen |
+| Basic Flow | <ol><li>Driver input information about their vehcle</li><li>System saves that info</li></ol> |
+| Exceptions | |
+| Constraints | |
+| Related | US 03.04.01 |
 
 ---
 
@@ -468,5 +481,3 @@ US 1.09.01 (added 2016-11-14)
 ---
 
 [Top](https://github.com/CMPUT301F16T01/Carrier/wiki/Requirement-Specifications#)
-
-Reference: https://github.com/CMPUT301F15T09/Cloud9/wiki/Use-Cases
