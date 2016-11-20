@@ -174,4 +174,8 @@
 
 ## Code reuse permissions:
 
-**Stack Overflow** contributions are licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) with the requirement of [attribution](https://stackoverflow.blog/2009/06/attribution-required/). ** In no way is our team endorsed by Stack Overflow or the authors of any question/response on Stack Overflow. **
+**Stack Overflow** contributions are licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) with the requirement of [attribution](https://stackoverflow.blog/2009/06/attribution-required/). **In no way is our team endorsed by Stack Overflow or the authors of any question/response on Stack Overflow.**
+
+**osmbonuspack** is licensed under [LGPL-3.0](https://www.gnu.org/licenses/lgpl-3.0.en.html) as noted [here](https://github.com/MKergall/osmbonuspack/blob/master/LICENSE.md). LGPL code is compatible with the GPL license used for this project. Because all source code is public, we meet the LGPL requirements of making borrowed/modified source code visible to users. 
+
+**Android Developer** source code is licensed under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0) as noted [here](https://developer.android.com/license.html). GPLv3 licenses are compatible with Apache 2.0 software and are absorbed to be under the GPLv3 license in this work.
