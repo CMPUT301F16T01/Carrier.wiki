@@ -1,5 +1,7 @@
-Format:
+[Format](#Format)
+[Permissions and Disclaimers](#Code_reuse_permissions)
 
+## Format
 ||**File Name**|
 |---|---|
 |1|**Function Name**|
@@ -168,6 +170,6 @@ Format:
 
 ---
 
-Code reuse permissions:
+## Code reuse permissions:
 
 **Stack Overflow** contributions are licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) with the requirement of [attribution](https://stackoverflow.blog/2009/06/attribution-required/). ** In no way is our team endorsed by Stack Overflow or the authors of any question/response on Stack Overflow. **
