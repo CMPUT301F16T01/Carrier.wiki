@@ -290,6 +290,7 @@
 | Basic Flow | <ol><li>The driver inputs a keyword for the query.</li><li>The system returns a list of open requests matched to the queried keyword, sorted in proximity to the driver's current location.</li></ol> |
 | Exceptions | &nbsp;&nbsp;2 There are no open requests within range and/or there are no open requests that match the queried keyword.<br> &nbsp;&nbsp;2.1 The system returns no search results. <br>&nbsp;&nbsp;2.2 The system continues normally.  |
 | Constraints | Search results are limited by a range that is deemed "close enough" to the driver's current location. |
+| Extends | Searching #1 and Searching #2 |
 | Related | US 04.02.01 |
 
 ---
@@ -299,12 +300,12 @@
 | Use Case Name | SearchRequestsByPrice |
 | Description | As a driver, I should be able filter request searches by price per KM and price. |
 | Actors | Driver |
-| Goal | Driver sees search results, prioritized by price per KM and price. |
-| Trigger | Driver submits a search query based on a double. |
+| Goal | Driver sees search results, filtered by price per KM and/or price. |
+| Trigger | Driver is in the search system |
 | Preconditions | Driver is logged in. |
-| Post conditions | The driver sees a list of zero to many search results queried by double, sorted in order of price. |
-| Basic Flow | <ol><li>The driver inputs a double for the query.</li><li>The system returns a list of open requests matched to the queried double, sorted in proximity to price.</li></ol> |
-| Exceptions | &nbsp;&nbsp;2 There are no open requests within range<br> &nbsp;&nbsp;2.1 The system returns no search results. <br>&nbsp;&nbsp;2.2 The system continues normally.  |
+| Post conditions | The driver sees a list of zero to many search results filtered by their options |
+| Basic Flow | <ol><li>The user specifies if they want to filter search results by price and/or price per kilometer</li><li>The system allows the user to specify these values</li><li>The user performs a regular search operation (i.e. search by location or search by keyword)</li><li>The system returns a list of requests filtered by regular search measures and the price/price per kilometer</li></ol> |
+| Exceptions | &nbsp;&nbsp;4 There are no open requests within range<br> &nbsp;&nbsp;4.1 The system returns no search results. <br>&nbsp;&nbsp;4.2 The system continues normally.  |
 | Constraints |  |
 | Related | US 04.03.01 |
 
