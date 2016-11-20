@@ -1,5 +1,7 @@
-[Format](#Format)
-[Permissions and Disclaimers](#Code_reuse_permissions)
+1. [Format](#format)
+
+2. [Permissions and Disclaimers](#code-reuse-permissions)
+
 
 ## Format
 ||**File Name**|
