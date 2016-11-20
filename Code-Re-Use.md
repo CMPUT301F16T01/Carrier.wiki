@@ -55,6 +55,11 @@ Format:
 | |Source: [Requesting Permissions at Run Time](https://goo.gl/9FTnEL)|
 | |Author: Android Dev Docs|
 | |Retrieved on: November 9th, 2016|
+|2|**onRequestPermissionsResult, checkPermissions**|
+| |Source: [Implement scroll up in ListView but refresh when at top](http://stackoverflow.com/questions/26295481/android-swiperefreshlayout-how-to-implement-canchildscrollup-if-child-is-not-a-l)|
+| |Questioner: [iamlukeyb](http://stackoverflow.com/users/1032307/iamlukeyb)|
+| |Solution Provider: [Twibit](http://stackoverflow.com/users/2819876/twibit) and iamlukeyb | 
+| |Retrieved on: November 16th, 2016|
 
 ---
 
@@ -160,3 +165,9 @@ Format:
 | |Source: [Adding "..." at the end of a textview if it is too long](http://stackoverflow.com/questions/8616631/textview-cuts-off-text-when-it-is-long-enough)|
 | |Author: Santhosh Shettigar|
 | |Retrieved on: November 13th, 2016|
+
+---
+
+Code reuse permissions:
+
+**Stack Overflow** contributions are licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) with the requirement of [attribution](https://stackoverflow.blog/2009/06/attribution-required/). ** In no way is our team endorsed by Stack Overflow or the authors of any question/response on Stack Overflow. **
