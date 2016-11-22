@@ -172,6 +172,25 @@
 
 ---
 
+||**UserProfileActivity**|
+|---|---|
+|1|**callPhone**|
+| |Source: http://stackoverflow.com/questions/5403308/make-a-phone-call-click-on-a-button|
+| |Author: Shaista Naaz|
+| |Retrieved on: November 21st 2016|
+
+---
+
+
+||**UserProfileActivity**|
+|---|---|
+|1|**emailUser**|
+| |Source: http://stackoverflow.com/questions/21720640/sending-email-from-android-app-when-click-on-button|
+| |Author: localhost|
+| |Retrieved on: November 21st 2016|
+
+---
+
 ## Code reuse permissions:
 
 **Stack Overflow** contributions are licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) with the requirement of [attribution](https://stackoverflow.blog/2009/06/attribution-required/). **In no way is our team endorsed by Stack Overflow or the authors of any question/response on Stack Overflow.**
