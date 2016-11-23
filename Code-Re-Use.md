@@ -35,27 +35,36 @@
 | |Author: [yubaraj poudel](http://stackoverflow.com/users/4670837/yubaraj-poudel)|
 | |Posted on: August 6th, 2016|
 | |Retrieved on: November 10th, 2016|
+|3|**getView** (to fix in code)|
+| |Source: [Adding "..." at the end of a textview if it is too long](http://stackoverflow.com/questions/8616631/textview-cuts-off-text-when-it-is-long-enough)|
+| |Author: [Santhosh Shettigar](http://stackoverflow.com/users/196579/santhosh-shettigar)|
+| |Posted on: December 23rd, 2011|
+| |Retrieved on: November 13th, 2016|
 
 ---
 
+### FareCalculator
 ||**FareCalculator**|
 |---|---|
 |1|**getEstimate**|
-| |Source: [How much does Uber cost? Uber fare estimator](https://goo.gl/qosloV)|
+| |Source: [How much does Uber cost? Uber fare estimator](http://www.ridesharingdriver.com/how-much-does-uber-cost-uber-fare-estimator/)|
 | |Author: Dough|
 | |Retrieved on: November 1st, 2016|
 
 --- 
 
-||**Help and Legend**|
+### HelpActivity
+||**HelpActivity**|
 |---|---|
-|1|**XML**|
+|1|**R.layout.activity_help_legend**|
 | |Source: [Android: Textview drawable how to change padding between drawable and text?](https://goo.gl/rwJLOy)|
 | |Author: ssantos|
+| |Posted on: October 14th, 2013|
 | |Retrieved on: November 2nd, 2016|
 
 ---
 
+### MainActivity
 ||**MainActivity**|
 |---|---|
 |1|**onRequestPermissionsResult, checkPermissions**|
@@ -71,7 +80,7 @@
 ---
 
 ### MakeRequestActivity
-||**MakeRequestActivity**|
+||**Requests/MakeRequestActivity.java**|
 |---|---|
 |1|**RepeatUpdater, setButtons**|
 | |Source: [Continuously increase integer value as the button is pressed](http://stackoverflow.com/questions/7938516/continuously-increase-integer-value-as-the-button-is-pressed)|
@@ -83,6 +92,16 @@
 | |Author: [ρяσѕρєя K](http://stackoverflow.com/users/1202025/%CF%81%D1%8F%CF%83%D1%95%CF%81%D1%94%D1%8F-k)|
 | |Posted on: January 12th, 2013|
 | |Retrieved on: November 7th, 2016|
+
+
+---
+
+||**Manifest**|
+|---|---|
+|1|**Manifest**|
+| |Source: [Do not allow landscape mode](http://stackoverflow.com/questions/18189705/how-to-disable-rotating-to-landscape-mode)|
+| |Author: TronicZomB|
+| |Retrieved on: November 13th, 2016|
 
 ---
 
@@ -96,7 +115,7 @@
 ---
 
 ### RiderRequestActivity
-||**RiderRequestActivity**|
+||**Requests/RiderRequestActivity.java**|
 |---|---|
 |1|**getRoadAsync, UpdateRoadTask**|
 | |Source: [OSMDroidBonuspack Tutorial_0](https://github.com/MKergall/osmbonuspack/wiki/Tutorial_0)|
@@ -110,75 +129,46 @@
 
 ---
 
-||**SearchActivity**|
+### SearchActivity
+||**Searching/SearchActivity.java**|
 |---|---|
 |1|**searchByKeyword**|
-| |Source: [Dialogs](https://goo.gl/6AAnXP)|
+| |Source: [Dialogs](https://developer.android.com/guide/topics/ui/dialogs.html)|
 | |Author: Android Dev Docs|
 | |Retrieved on: October 28th, 2016|
 
 ---
 
+### SetLocationsActivity
 ||**SetLocationsActivity**|
 |---|---|
 |1|**onActivityResult**|
 | |Source: [How to pass data from 2nd activity to 1st activity when pressed back?](http://stackoverflow.com/questions/14292398/how-to-pass-data-from-2nd-activity-to-1st-activity-when-pressed-back-android)|
-| |Author: ρяσѕρєя K|
+| |Author: [ρяσѕρєя K](http://stackoverflow.com/users/1202025/%CF%81%D1%8F%CF%83%D1%95%CF%81%D1%94%D1%8F-k)|
+| |Posted on: January 12th, 2013|
 | |Retrieved on: November 7th, 2016|
 |2|**onCreate, onStart, onStop**|
 | |Source: [Getting the last known location](https://developer.android.com/training/location/retrieve-current.html)|
 | |Author: Android Developer Docs|
-| | Retrieved on: November 9th, 2016|
+| |Retrieved on: November 9th, 2016|
 |3|**onRequestPermissionsResult**|
 | |Source: [Requesting Permissions at Run Time](https://developer.android.com/training/permissions/requesting.html)|
 | |Author: Android Developer Docs|
 | |Retrieved on: November 9th, 2016|
-|4|**onConnected, longPressHelper**|
+|4|**onConnected, longPressHelper, singleTapConfirmedHelper**|
 | |Source: [OSMDroidBonuspack Tutorial_0](https://github.com/MKergall/osmbonuspack/wiki/Tutorial_0)|
 | |Author: MKergall|
 | |Retrieved on: November 9th, 2016|
 |5|**getCurrentLocation**|
 | |Source: [Maps Permissions](http://stackoverflow.com/questions/37986082/android-googlemaps-mylocation-permission)|
-| |Author: antonio|
+| |Author: [antonio](http://stackoverflow.com/users/4558709/antonio)|
+| |Posted on: June 23rd, 2016|
 | |Retrieved on: November 9th, 2016|
 |6|**getAddress**|
 | |Source: [osmdroid bonus pack reverse geolocation](http://stackoverflow.com/questions/26217983/osmdroid-bonus-pack-reverse-geolocation)|
-| |Author: cristina|
+| |Author: [cristina](http://stackoverflow.com/users/4095382/cristina)|
+| |Posted on: October 6th, 2014|
 | |Retrieved on: November 11th, 2016|
-
----
-
-### ViewLocationsActivity
-||**ViewLocationsActivity**|
-|---|---|
-|1|**getRoadAsync, UpdateRoadTask**|
-| |Source: [OSMDroidBonuspack Tutorial_0](https://github.com/MKergall/osmbonuspack/wiki/Tutorial_0)|
-| |Author: MKergall|
-| |Retrieved on: November 9th, 2016|
-|2|**getRoadAsync, UpdateRoadTask**|
-| |Source: [OSMBonuspack RoadManager NetworkOnMainThreadException](http://stackoverflow.com/questions/38539637/osmbonuspack-roadmanager-networkonmainthreadexception)|
-| |Author: [yubaraj poudel](http://stackoverflow.com/users/4670837/yubaraj-poudel)|
-| |Posted on: August 6th, 2016|
-| |Retrieved on: November 10th, 2016|
-
----
-
-||**Manifest**|
-|---|---|
-|1|**Manifest**|
-| |Source: [Do not allow landscape mode](http://stackoverflow.com/questions/18189705/how-to-disable-rotating-to-landscape-mode)|
-| |Author: TronicZomB|
-| |Retrieved on: November 13th, 2016|
-
-
----
-
-||**Rider/DriverViewRequestActivity**|
-|---|---|
-|1|**getView**|
-| |Source: [Adding "..." at the end of a textview if it is too long](http://stackoverflow.com/questions/8616631/textview-cuts-off-text-when-it-is-long-enough)|
-| |Author: Santhosh Shettigar|
-| |Retrieved on: November 13th, 2016|
 
 ---
 
@@ -191,13 +181,27 @@
 
 ---
 
-
 ||**UserProfileActivity**|
 |---|---|
 |1|**emailUser**|
 | |Source: http://stackoverflow.com/questions/21720640/sending-email-from-android-app-when-click-on-button|
 | |Author: localhost|
 | |Retrieved on: November 21st 2016|
+
+---
+
+### ViewLocationsActivity
+||**Requests/ViewLocationsActivity.java**|
+|---|---|
+|1|**getRoadAsync, UpdateRoadTask**|
+| |Source: [OSMDroidBonuspack Tutorial_0](https://github.com/MKergall/osmbonuspack/wiki/Tutorial_0)|
+| |Author: MKergall|
+| |Retrieved on: November 9th, 2016|
+|2|**getRoadAsync, UpdateRoadTask**|
+| |Source: [OSMBonuspack RoadManager NetworkOnMainThreadException](http://stackoverflow.com/questions/38539637/osmbonuspack-roadmanager-networkonmainthreadexception)|
+| |Author: [yubaraj poudel](http://stackoverflow.com/users/4670837/yubaraj-poudel)|
+| |Posted on: August 6th, 2016|
+| |Retrieved on: November 10th, 2016|
 
 ---
 
