@@ -178,12 +178,12 @@
 
 ||**UserProfileActivity**|
 |---|---|
-|1|**callPhone**|
+|1|**callPhone** (to fix in code)|
 | |Source: [make a phone call click on a button](http://stackoverflow.com/questions/5403308/make-a-phone-call-click-on-a-button)|
 | |Author: [Shaista Naaz](http://stackoverflow.com/users/628090/shaista-naaz)|
 | |Posted on: March 23rd, 2011|
 | |Retrieved on: November 21st, 2016|
-|2|**emailUser**|
+|2|**emailUser** (to fix in code)|
 | |Source: [Sending Email from Android app when click on button](http://stackoverflow.com/questions/21720640/sending-email-from-android-app-when-click-on-button)|
 | |Author: [localhost](http://stackoverflow.com/users/3275491/localhost)|
 | |Posted on: February 12th, 2014|
