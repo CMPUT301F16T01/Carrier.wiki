@@ -96,20 +96,24 @@
 
 ---
 
+### Manifest
 ||**Manifest**|
 |---|---|
 |1|**Manifest**|
-| |Source: [Do not allow landscape mode](http://stackoverflow.com/questions/18189705/how-to-disable-rotating-to-landscape-mode)|
-| |Author: TronicZomB|
+| |Source: [How to disable rotating to landscape mode?](http://stackoverflow.com/questions/18189705/how-to-disable-rotating-to-landscape-mode)|
+| |Author: [TronicZomB](http://stackoverflow.com/users/2069587/troniczomb)|
+| |Posted on: August 12th, 2013|
 | |Retrieved on: November 13th, 2016|
 
 ---
 
+### Mock Fare Calculator
 ||**MockFareCalculator**|
 |---|---|
 |1|**getEstimate**|
-| |Source: [Java Generate Random Number Between Two Given Values [duplicate]](https://goo.gl/mpm34N)|
-| |Author: user2512642|
+| |Source: [Java Generate Random Number Between Two Given Values](http://stackoverflow.com/questions/5271598/java-generate-random-number-between-two-given-values)|
+| |Author: [user2512642](http://stackoverflow.com/users/2512642/user2512642)|
+| |Posted on: June 22nd, 2013|
 | |Retrieved on: October 31st, 2016|
 
 ---
@@ -175,18 +179,15 @@
 ||**UserProfileActivity**|
 |---|---|
 |1|**callPhone**|
-| |Source: http://stackoverflow.com/questions/5403308/make-a-phone-call-click-on-a-button|
-| |Author: Shaista Naaz|
-| |Retrieved on: November 21st 2016|
-
----
-
-||**UserProfileActivity**|
-|---|---|
-|1|**emailUser**|
-| |Source: http://stackoverflow.com/questions/21720640/sending-email-from-android-app-when-click-on-button|
-| |Author: localhost|
-| |Retrieved on: November 21st 2016|
+| |Source: [make a phone call click on a button](http://stackoverflow.com/questions/5403308/make-a-phone-call-click-on-a-button)|
+| |Author: [Shaista Naaz](http://stackoverflow.com/users/628090/shaista-naaz)|
+| |Posted on: March 23rd, 2011|
+| |Retrieved on: November 21st, 2016|
+|2|**emailUser**|
+| |Source: [Sending Email from Android app when click on button](http://stackoverflow.com/questions/21720640/sending-email-from-android-app-when-click-on-button)|
+| |Author: [localhost](http://stackoverflow.com/users/3275491/localhost)|
+| |Posted on: February 12th, 2014|
+| |Retrieved on: November 21st, 2016|
 
 ---
 
