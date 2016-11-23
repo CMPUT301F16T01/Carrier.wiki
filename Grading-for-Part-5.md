@@ -4,8 +4,8 @@
 (0) Excellent: All addressed, well addressed, consistent
 (-1) Good: Mostly addressed, well addressed, some inconsistency
 # Code Base:
-(3) Excellent: 
-(2) Good:  
+(3) Excellent: Excellent effort, Relatively consistent, Base requirements complete, New requirements complete, Synchronized with Use Cases, UML, and Tests, Clean code
+(2) Good: Good quality, Some inconsistency, Base requirements complete, New requirements complete, Synchronized with Use Cases, UML, and Tests
 # Tangible Demo: 
 (3) Excellent: Demoable, clear, realistic test inputs
 (2) Good: Demoable, rough edges, realistic test inputs
