@@ -13,7 +13,8 @@
 
 ---
 
-# ConnectionChecker
+### ConnectionChecker
+|---|---|
 |1|**ConnectionChecker**|
 | |Source: [Determining and Monitoring the Connectivity Status](https://goo.gl/oximGj)|
 | |Author: Android Dev Docs|
