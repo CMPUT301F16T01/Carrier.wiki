@@ -52,26 +52,27 @@ Contingency: We have reading week and a week before project part five as a buffe
 * Make sure tests are up to date
 * Complete 15 use cases, bolded ones have been completed.
     - Requests
-        - US 01.05.01 - As a rider, I want to be able to phone or email the driver who accepted a request.
+        - **US 01.05.01 - As a rider, I want to be able to phone or email the driver who accepted a request.**
         - US 01.07.01 - As a rider, I want to confirm the completion of a request and enable payment.
         - US 01.08.01 - As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
     - Searching
-        - US 04.01.01 - As a driver, I want to browse and search for open requests by geo-location.
+        - **US 04.01.01 - As a driver, I want to browse and search for open requests by geo-location.**
     - Offline behavior
-        - US 08.01.01 - As an driver, I want to see requests that I already accepted while offline.
-        - US 08.02.01 - As a rider, I want to see requests that I have made while offline.
+        - **US 08.01.01 - As an driver, I want to see requests that I already accepted while offline.**
+        - **US 08.02.01 - As a rider, I want to see requests that I have made while offline.**
         - US 08.03.01 - As a rider, I want to make requests that will be sent once I get connectivity again.
         - US 08.04.01 - As a driver, I want to accept requests that will be sent once I get connectivity again.
     - Accepting (Needs more testing)
+        - US 05.01.01 - **As a driver,  I want to accept a request I agree with** and accept that offered payment upon completion.
         - US 05.03.01 - As a driver, I want to see if my acceptance was confirmed.
         - US 05.04.01 - As a driver, I want to be notified if my ride offer was accepted
 
     - Surprise (Requirements cluster 2)
-        - US 1.09.01 - As a rider, I should see a description of the driver's vehicle.
-        - US 03.04.01 - As a driver, in my profile I can provide details about the vehicle I drive.
-        - US 04.03.01 - As a driver, I should be able filter request searches by price per KM and price.
+        - **US 1.09.01 - As a rider, I should see a description of the driver's vehicle.**
+        - **US 03.04.01 - As a driver, in my profile I can provide details about the vehicle I drive.**
+        - **US 04.03.01 - As a driver, I should be able filter request searches by price per KM and price.**
         - **US 04.04.01 - As a driver, I should be able to see the addresses of the requests.**
-        - US 04.05.01 - As a driver, I should be able to search by address or nearby an address.
+        - **US 04.05.01 - As a driver, I should be able to search by address or nearby an address.**
 
 ### NOV 20 to NOV 26 week 7
 * Meeting: Nov 23
