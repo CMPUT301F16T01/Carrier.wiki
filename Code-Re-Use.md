@@ -6,15 +6,14 @@
 ## Format
 ||**File Name**|
 |---|---|
-|1|**Function Name**|
+|1|**Method Name**|
 | |Source: <source link>|
 | |Author: <author>|
 | |Retrieved on: <date>|
 
 ---
 
-||**ConnectionChecker**|
-|---|---|
+# ConnectionChecker
 |1|**ConnectionChecker**|
 | |Source: [Determining and Monitoring the Connectivity Status](https://goo.gl/oximGj)|
 | |Author: Android Dev Docs|
