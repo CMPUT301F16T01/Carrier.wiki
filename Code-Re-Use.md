@@ -95,6 +95,7 @@
 
 ---
 
+### RiderRequestActivity
 ||**RiderRequestActivity**|
 |---|---|
 |1|**getRoadAsync, UpdateRoadTask**|
@@ -103,7 +104,8 @@
 | |Retrieved on: November 9th, 2016|
 |2|**getRoadAsync, UpdateRoadTask**|
 | |Source: [OSMBonuspack RoadManager NetworkOnMainThreadException](http://stackoverflow.com/questions/38539637/osmbonuspack-roadmanager-networkonmainthreadexception)|
-| |Author: yubaraj poudel|
+| |Author: [yubaraj poudel](http://stackoverflow.com/users/4670837/yubaraj-poudel)|
+| |Posted on: August 6th, 2016|
 | |Retrieved on: November 10th, 2016|
 
 ---
@@ -146,15 +148,17 @@
 
 ---
 
+### ViewLocationsActivity
 ||**ViewLocationsActivity**|
 |---|---|
-|1|**ViewLocationsActivity**|
+|1|**getRoadAsync, UpdateRoadTask**|
 | |Source: [OSMDroidBonuspack Tutorial_0](https://github.com/MKergall/osmbonuspack/wiki/Tutorial_0)|
 | |Author: MKergall|
 | |Retrieved on: November 9th, 2016|
-|2|**ViewLocationsActivity**|
+|2|**getRoadAsync, UpdateRoadTask**|
 | |Source: [OSMBonuspack RoadManager NetworkOnMainThreadException](http://stackoverflow.com/questions/38539637/osmbonuspack-roadmanager-networkonmainthreadexception)|
-| |Author: yubaraj poudel|
+| |Author: [yubaraj poudel](http://stackoverflow.com/users/4670837/yubaraj-poudel)|
+| |Posted on: August 6th, 2016|
 | |Retrieved on: November 10th, 2016|
 
 ---
