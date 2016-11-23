@@ -23,7 +23,8 @@
 
 ---
 
-||**DriverViewRequestActivity**|
+### DriverViewRequestActivity
+||**Requests/DriverViewRequestActivity.java**|
 |---|---|
 |1|**getRoadAsync, UpdateRoadTask**|
 | |Source: [OSMDroidBonuspack Tutorial_0](https://github.com/MKergall/osmbonuspack/wiki/Tutorial_0)|
@@ -63,21 +64,24 @@
 | |Retrieved on: November 9th, 2016|
 |2|**onRequestPermissionsResult, checkPermissions**|
 | |Source: [Implement scroll up in ListView but refresh when at top](http://stackoverflow.com/questions/26295481/android-swiperefreshlayout-how-to-implement-canchildscrollup-if-child-is-not-a-l)|
-| |Questioner: [iamlukeyb](http://stackoverflow.com/users/1032307/iamlukeyb)|
-| |Solution Provider: [Twibit](http://stackoverflow.com/users/2819876/twibit) and iamlukeyb | 
+| |Author: [Twibit](http://stackoverflow.com/users/2819876/twibit) and [iamlukeyb](http://stackoverflow.com/users/1032307/iamlukeyb)| 
+| |Posted on: October 10th, 2014|
 | |Retrieved on: November 16th, 2016|
 
 ---
 
+### MakeRequestActivity
 ||**MakeRequestActivity**|
 |---|---|
-|1|**MakeRequestActivity**|
+|1|**RepeatUpdater, setButtons**|
 | |Source: [Continuously increase integer value as the button is pressed](http://stackoverflow.com/questions/7938516/continuously-increase-integer-value-as-the-button-is-pressed)|
-| |Author: Yar|
+| |Author: [Yar](http://stackoverflow.com/users/525319/yar)|
+| |Posted on: October 29th, 2011|
 | |Retrieved on: November 5th, 2016|
 |2|**onActivityResult**|
 | |Source: [How to pass data from 2nd activity to 1st activity when pressed back?](http://stackoverflow.com/questions/14292398/how-to-pass-data-from-2nd-activity-to-1st-activity-when-pressed-back-android)|
-| |Author: ρяσѕρєя K|
+| |Author: [ρяσѕρєя K](http://stackoverflow.com/users/1202025/%CF%81%D1%8F%CF%83%D1%95%CF%81%D1%94%D1%8F-k)|
+| |Posted on: January 12th, 2013|
 | |Retrieved on: November 7th, 2016|
 
 ---
