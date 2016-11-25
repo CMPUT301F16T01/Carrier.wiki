@@ -135,6 +135,11 @@
 | |Author: [yubaraj poudel](http://stackoverflow.com/users/4670837/yubaraj-poudel)|
 | |Posted on: August 6th, 2016|
 | |Retrieved on: November 10th, 2016|
+|3|**zoomToBounds**|
+| |Source: [OSMDroid: zooming to show the whole PathOverlay](http://stackoverflow.com/questions/20608590/osmdroid-zooming-to-show-the-whole-pathoverlay)|
+| |Author: [theBugger](http://stackoverflow.com/users/6769091/thebugger)|
+| |Posted on: September 30th, 2016|
+| |Retrieved on: November 24th, 2016|
 
 ---
 
