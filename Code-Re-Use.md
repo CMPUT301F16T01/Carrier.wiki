@@ -35,7 +35,12 @@
 | |Author: [yubaraj poudel](http://stackoverflow.com/users/4670837/yubaraj-poudel)|
 | |Posted on: August 6th, 2016|
 | |Retrieved on: November 10th, 2016|
-|3|**getView** (to fix in code)|
+|3|**zoomToBounds**|
+| |Source: [OSMDroid: zooming to show the whole PathOverlay](http://stackoverflow.com/questions/20608590/osmdroid-zooming-to-show-the-whole-pathoverlay)|
+| |Author: [theBugger](http://stackoverflow.com/users/6769091/thebugger)|
+| |Posted on: September 30th, 2016|
+| |Retrieved on: November 24th, 2016|
+|4|**getView** (to fix in code)|
 | |Source: [Adding "..." at the end of a textview if it is too long](http://stackoverflow.com/questions/8616631/textview-cuts-off-text-when-it-is-long-enough)|
 | |Author: [Santhosh Shettigar](http://stackoverflow.com/users/196579/santhosh-shettigar)|
 | |Posted on: December 23rd, 2011|
