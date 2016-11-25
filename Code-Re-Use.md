@@ -19,7 +19,20 @@
 |1|**ConnectionChecker**|
 | |Source: [Determining and Monitoring the Connectivity Status](https://goo.gl/oximGj)|
 | |Author: Android Dev Docs|
-| |Retrieved on: November 13, 2016|
+| |Retrieved on: November 13th, 2016|
+|2|**ConnectionChecker**|
+| |Source: [AsyncTask](https://developer.android.com/reference/android/os/AsyncTask.html)|
+| |Author: Android Dev Docs|
+| |Retrieved on: November 24, 2016|
+|3|**ConnectionChecker**|
+| |Source: [HttpURLConnection](https://developer.android.com/reference/java/net/HttpURLConnection.html)|
+| |Author: Android Dev Docs|
+| |Retrieved on: November 24, 2016|
+|4|**ConnectionChecker**|
+| |Source: [HttpURLConnection is throwing exception](http://stackoverflow.com/questions/15496278/httpurlconnection-is-throwing-exception)|
+| |Author: [Raghunandan](http://stackoverflow.com/users/653856/raghunandan)|
+| |Posted on: March 19th, 2013|
+| |Retrieved on: November 24, 2016|
 
 ---
 
