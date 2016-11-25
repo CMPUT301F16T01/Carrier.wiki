@@ -188,16 +188,21 @@
 
 ||**UserProfileActivity**|
 |---|---|
-|1|**callPhone** (to fix in code)|
+|1|**callPhone**|
 | |Source: [make a phone call click on a button](http://stackoverflow.com/questions/5403308/make-a-phone-call-click-on-a-button)|
 | |Author: [Shaista Naaz](http://stackoverflow.com/users/628090/shaista-naaz)|
 | |Posted on: March 23rd, 2011|
 | |Retrieved on: November 21st, 2016|
-|2|**emailUser** (to fix in code)|
+|2|**emailUser**|
 | |Source: [Sending Email from Android app when click on button](http://stackoverflow.com/questions/21720640/sending-email-from-android-app-when-click-on-button)|
 | |Author: [localhost](http://stackoverflow.com/users/3275491/localhost)|
 | |Posted on: February 12th, 2014|
 | |Retrieved on: November 21st, 2016|
+|3|**hideKeyboard**|
+| |Source: [Close/hide the Android Soft Keyboard](http://stackoverflow.com/questions/1109022/close-hide-the-android-soft-keyboard)|
+| |Author: [Reto Meier](http://stackoverflow.com/users/822/reto-meier)|
+| |Posted on: September 11th, 2015|
+| |Retrieved on: November 24th, 2016|
 
 ---
 
@@ -213,6 +218,11 @@
 | |Author: [yubaraj poudel](http://stackoverflow.com/users/4670837/yubaraj-poudel)|
 | |Posted on: August 6th, 2016|
 | |Retrieved on: November 10th, 2016|
+|3|**zoomToBounds**|
+| |Source: [OSMDroid: zooming to show the whole PathOverlay](http://stackoverflow.com/questions/20608590/osmdroid-zooming-to-show-the-whole-pathoverlay)|
+| |Author: [theBugger](http://stackoverflow.com/users/6769091/thebugger)|
+| |Posted on: September 30th, 2016|
+| |Retrieved on: November 24th, 2016|
 
 ---
 
