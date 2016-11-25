@@ -112,7 +112,7 @@
 
 ---
 
-### Mock Fare Calculator
+### MockFareCalculator
 ||**MockFareCalculator**|
 |---|---|
 |1|**getEstimate**|
@@ -120,6 +120,17 @@
 | |Author: [user2512642](http://stackoverflow.com/users/2512642/user2512642)|
 | |Posted on: June 22nd, 2013|
 | |Retrieved on: October 31st, 2016|
+
+---
+
+### OfferingDriversArrayAdapter
+||**OfferingDriversArrayAdapter.java**|
+|---|---|
+|1|**Constructor**|
+| |Source: [Getting activity from context in android](http://stackoverflow.com/questions/9891360/getting-activity-from-context-in-android)|
+| |Author: [Boris Strandjev](http://stackoverflow.com/users/1108032/boris-strandjev)|
+| |Posted on: March 27th, 2012|
+| |Retrieved on: November 24th, 2016|
 
 ---
 
@@ -150,6 +161,22 @@
 | |Source: [Dialogs](https://developer.android.com/guide/topics/ui/dialogs.html)|
 | |Author: Android Dev Docs|
 | |Retrieved on: October 28th, 2016|
+
+---
+
+### SearchAddressChoiceActivity
+||**Searching/SearchAddressChoiceActivity.java**|
+|---|---|
+|1|**onCreate**|
+| |Source: [Use “ENTER” key on softkeyboard instead of clicking button](http://stackoverflow.com/questions/4451374/use-enter-key-on-softkeyboard-instead-of-clicking-button)|
+| |Author: [Nailuj](http://stackoverflow.com/users/310001/nailuj)|
+| |Posted on: December 15th, 2010|
+| |Retrieved on: November 24th, 2016|
+|2|**hideKeyboard**|
+| |Source: [Close/hide the Android Soft Keyboard](http://stackoverflow.com/questions/1109022/close-hide-the-android-soft-keyboard)|
+| |Author: [Reto Meier](http://stackoverflow.com/users/822/reto-meier)|
+| |Posted on: September 11th, 2015|
+| |Retrieved on: November 24th, 2016|
 
 ---
 
