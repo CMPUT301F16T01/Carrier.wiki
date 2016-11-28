@@ -130,6 +130,7 @@ Contingency: We have reading week and a week before project part five as a buffe
     - Make sure the app looks nice when the phone is rotated.
     - Address [Flush cached files when user logs out online](https://github.com/CMPUT301F16T01/Carrier/issues/208)
     - Address [Generalize RequestList](https://github.com/CMPUT301F16T01/Carrier/issues/162)
+    - User can change start and end points 
 # Additional Information
 
 ### Midterm Schedules for Team Members
