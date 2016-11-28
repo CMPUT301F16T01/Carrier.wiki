@@ -90,7 +90,7 @@ Contingency: We have reading week and a week before project part five as a buffe
 * Deadlines: **PROJECT PART 5** (NOV 28, Mon)
 
 # Project Timeline Part 6
-### DEC 04 to DEC 10
+### DEC 04 to DEC 10 Week 9
 * Meeting: Dec 07
 * Complete the extra user stories that were added but not required.
 * Work to be done:
@@ -100,8 +100,8 @@ Contingency: We have reading week and a week before project part five as a buffe
     - Address [Issue 155](https://github.com/CMPUT301F16T01/Carrier/issues/155)
     - Address [Issue 171](https://github.com/CMPUT301F16T01/Carrier/issues/171)
 
-### DEC 11 to DEC 17
-* Meeting: Dec 14
+### DEC 11 to DEC 17 Week 10
+* Meeting: Dec 14 
 * Update UML to reflect changes to the code.
 * Start addresses enhancements and bugs we have labelled won't fix.
 * Aim to get one enhancement done each a week.
@@ -112,7 +112,7 @@ Contingency: We have reading week and a week before project part five as a buffe
     - Address [Issue 93](https://github.com/CMPUT301F16T01/Carrier/issues/93)
     - Address [Issue 105](https://github.com/CMPUT301F16T01/Carrier/issues/105)
 
-### DEC 18 to DEC 24
+### DEC 18 to DEC 24 Week 11
 * Meeting: Dec 21
 * Update UML to reflect the modified and added code.
 * Continue completing enhancements.
@@ -123,7 +123,7 @@ Contingency: We have reading week and a week before project part five as a buffe
     - Address [Issue 183](https://github.com/CMPUT301F16T01/Carrier/issues/183)
     - Address [Issue 184](https://github.com/CMPUT301F16T01/Carrier/issues/184)
 
-### DEC 25 to DEC 31
+### DEC 25 to DEC 31 Week 12
 * Meeting: Dec 28
 * Update UML
 
