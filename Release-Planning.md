@@ -99,6 +99,7 @@ Contingency: We have reading week and a week before project part five as a buffe
     - Address [Estimate  fare arrow transparencies when it is not possible to click](https://github.com/CMPUT301F16T01/Carrier/issues/154)
     - Address [Sort requests by status](https://github.com/CMPUT301F16T01/Carrier/issues/155)
     - Address [Update the price when you change the location](https://github.com/CMPUT301F16T01/Carrier/issues/171)
+    - Attempt to refactor Requests to implement the proxy pattern.
 
 ### DEC 11 to DEC 17 Week 10
 * Meeting: Dec 14 
