@@ -13,6 +13,17 @@
 
 ---
 
+## CarrierLocation
+||**CarrierLocation.java**|
+|---|---|
+|1|**setAddress**|
+| |Source: [Split Java String by New Line](http://stackoverflow.com/questions/454908/split-java-string-by-new-line)|
+| |Author: [cletus](http://stackoverflow.com/users/18393/cletus)|
+| |Posted on: January 18th, 2016|
+| |Retrieved on: November 27th, 2016|
+
+---
+
 ### ConnectionChecker
 ||**Notifications/ConnectionChecker.java**|
 |---|---|
@@ -147,6 +158,17 @@
 
 ---
 
+### RequestController
+||**Requests/RequestController.java**|
+|---|---|
+|1|**getAddress**|
+| |Source: [osmdroid bonus pack reverse geolocation](http://stackoverflow.com/questions/26217983/osmdroid-bonus-pack-reverse-geolocation)|
+| |Author: [cristina](http://stackoverflow.com/users/4095382/cristina)|
+| |Posted on: October 6th, 2014|
+| |Retrieved on: November 11th, 2016|
+
+---
+
 ### RiderRequestActivity
 ||**Requests/RiderRequestActivity.java**|
 |---|---|
@@ -218,11 +240,6 @@
 | |Author: [antonio](http://stackoverflow.com/users/4558709/antonio)|
 | |Posted on: June 23rd, 2016|
 | |Retrieved on: November 9th, 2016|
-|6|**getAddress**|
-| |Source: [osmdroid bonus pack reverse geolocation](http://stackoverflow.com/questions/26217983/osmdroid-bonus-pack-reverse-geolocation)|
-| |Author: [cristina](http://stackoverflow.com/users/4095382/cristina)|
-| |Posted on: October 6th, 2014|
-| |Retrieved on: November 11th, 2016|
 
 ---
 
