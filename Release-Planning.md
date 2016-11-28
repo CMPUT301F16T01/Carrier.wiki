@@ -121,7 +121,6 @@ Contingency: We have reading week and a week before project part five as a buffe
     - Address [Adding button feedback for call](https://github.com/CMPUT301F16T01/Carrier/issues/179)
     - Address [Make username bigger to click](https://github.com/CMPUT301F16T01/Carrier/issues/182)
     - Address [Allow user to specify geo-radius for searching](https://github.com/CMPUT301F16T01/Carrier/issues/183)
-    
 
 ### DEC 25 to DEC 31 Week 12
 * Meeting: Dec 28
@@ -130,7 +129,9 @@ Contingency: We have reading week and a week before project part five as a buffe
     - Make sure the app looks nice when the phone is rotated.
     - Address [Flush cached files when user logs out online](https://github.com/CMPUT301F16T01/Carrier/issues/208)
     - Address [Generalize RequestList](https://github.com/CMPUT301F16T01/Carrier/issues/162)
+    - Add other payment methods (PayPal, Credit card, etc.)
     - User can change start and end points 
+
 # Additional Information
 
 ### Midterm Schedules for Team Members
