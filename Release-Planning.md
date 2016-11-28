@@ -96,9 +96,9 @@ Contingency: We have reading week and a week before project part five as a buffe
 * Work to be done:
     - US 1.10.01 As a rider, I want to see some summary rating of the drivers who accepted my offers.
     - US 1.11.01 As a rider, I want to rate a driver for his/her service (1-5).
-    - Address [Issue 154](https://github.com/CMPUT301F16T01/Carrier/issues/154)
-    - Address [Issue 155](https://github.com/CMPUT301F16T01/Carrier/issues/155)
-    - Address [Issue 171](https://github.com/CMPUT301F16T01/Carrier/issues/171)
+    - Address [Estimate  fare arrow transparencies when it is not possible to click](https://github.com/CMPUT301F16T01/Carrier/issues/154)
+    - Address [Sort requests by status](https://github.com/CMPUT301F16T01/Carrier/issues/155)
+    - Address [Update the price when you change the location](https://github.com/CMPUT301F16T01/Carrier/issues/171)
 
 ### DEC 11 to DEC 17 Week 10
 * Meeting: Dec 14 
@@ -106,28 +106,30 @@ Contingency: We have reading week and a week before project part five as a buffe
 * Start addresses enhancements and bugs we have labelled won't fix.
 * Aim to get one enhancement done each a week.
 * To be done this week:
-    - Address [Issue 122](https://github.com/CMPUT301F16T01/Carrier/issues/122)
-    - Address [Issue 59](https://github.com/CMPUT301F16T01/Carrier/issues/59)
-    - Address [Issue 92](https://github.com/CMPUT301F16T01/Carrier/issues/92)
-    - Address [Issue 93](https://github.com/CMPUT301F16T01/Carrier/issues/93)
-    - Address [Issue 105](https://github.com/CMPUT301F16T01/Carrier/issues/105)
+    - Address [Create StatusIconView class](https://github.com/CMPUT301F16T01/Carrier/issues/122)
+    - Address [Refactor User Profile Activity](https://github.com/CMPUT301F16T01/Carrier/issues/59)
+    - Address [Code duplication in array adapter and view  request for status image](https://github.com/CMPUT301F16T01/Carrier/issues/92)
+    - Address [Make notifications link to the request it is about](https://github.com/CMPUT301F16T01/Carrier/issues/93)
+    - Address [Linking data instead of nesting it in Elastic Search](https://github.com/CMPUT301F16T01/Carrier/issues/105)
 
 ### DEC 18 to DEC 24 Week 11
 * Meeting: Dec 21
 * Update UML to reflect the modified and added code.
 * Continue completing enhancements.
 * To be done this week:
-    - Address [Issue 173](https://github.com/CMPUT301F16T01/Carrier/issues/173)
-    - Address [Issue 179](https://github.com/CMPUT301F16T01/Carrier/issues/179)
-    - Address [Issue 182](https://github.com/CMPUT301F16T01/Carrier/issues/182)
-    - Address [Issue 183](https://github.com/CMPUT301F16T01/Carrier/issues/183)
-    - Address [Issue 184](https://github.com/CMPUT301F16T01/Carrier/issues/184)
+    - Address [Status for make request](https://github.com/CMPUT301F16T01/Carrier/issues/173)
+    - Address [Adding button feedback for call](https://github.com/CMPUT301F16T01/Carrier/issues/179)
+    - Address [Make username bigger to click](https://github.com/CMPUT301F16T01/Carrier/issues/182)
+    - Address [Allow user to specify geo-radius for searching](https://github.com/CMPUT301F16T01/Carrier/issues/183)
+    
 
 ### DEC 25 to DEC 31 Week 12
 * Meeting: Dec 28
 * Update UML
-* Make sure the app looks nice when the phone is rotated.
-
+* To be done:
+    - Make sure the app looks nice when the phone is rotated.
+    - Address [Flush cached files when user logs out online](https://github.com/CMPUT301F16T01/Carrier/issues/208)
+    - Address [Generalize RequestList](https://github.com/CMPUT301F16T01/Carrier/issues/162)
 # Additional Information
 
 ### Midterm Schedules for Team Members
