@@ -94,11 +94,11 @@ Contingency: We have reading week and a week before project part five as a buffe
 * Meeting: Dec 07
 * Complete the extra user stories that were added but not required.
 * Work to be done:
-    - US 1.10.01 (ratings)
-    - US 1.11.01 (ratings)
-    - Address[Issue 154](https://github.com/CMPUT301F16T01/Carrier/issues/154)
-    - Address[Issue 155](https://github.com/CMPUT301F16T01/Carrier/issues/155)
-    - Address[Issue 171](https://github.com/CMPUT301F16T01/Carrier/issues/171)
+    - US 1.10.01 As a rider, I want to see some summary rating of the drivers who accepted my offers.
+    - US 1.11.01 As a rider, I want to rate a driver for his/her service (1-5).
+    - Address [Issue 154](https://github.com/CMPUT301F16T01/Carrier/issues/154)
+    - Address [Issue 155](https://github.com/CMPUT301F16T01/Carrier/issues/155)
+    - Address [Issue 171](https://github.com/CMPUT301F16T01/Carrier/issues/171)
 
 ### DEC 11 to DEC 17
 * Meeting: Dec 14
@@ -106,22 +106,22 @@ Contingency: We have reading week and a week before project part five as a buffe
 * Start addresses enhancements and bugs we have labelled won't fix.
 * Aim to get one enhancement done each a week.
 * To be done this week:
-    - Address[Issue 122](https://github.com/CMPUT301F16T01/Carrier/issues/122)
-    - Address[Issue 59](https://github.com/CMPUT301F16T01/Carrier/issues/59)
-    - Address[Issue 92](https://github.com/CMPUT301F16T01/Carrier/issues/92)
-    - Address[Issue 93](https://github.com/CMPUT301F16T01/Carrier/issues/93)
-    - Address[Issue 105](https://github.com/CMPUT301F16T01/Carrier/issues/105)
+    - Address [Issue 122](https://github.com/CMPUT301F16T01/Carrier/issues/122)
+    - Address [Issue 59](https://github.com/CMPUT301F16T01/Carrier/issues/59)
+    - Address [Issue 92](https://github.com/CMPUT301F16T01/Carrier/issues/92)
+    - Address [Issue 93](https://github.com/CMPUT301F16T01/Carrier/issues/93)
+    - Address [Issue 105](https://github.com/CMPUT301F16T01/Carrier/issues/105)
 
 ### DEC 18 to DEC 24
 * Meeting: Dec 21
 * Update UML to reflect the modified and added code.
 * Continue completing enhancements.
 * To be done this week:
-    - Address[Issue 173](https://github.com/CMPUT301F16T01/Carrier/issues/173)
-    - Address[Issue 179](https://github.com/CMPUT301F16T01/Carrier/issues/179)
-    - Address[Issue 182](https://github.com/CMPUT301F16T01/Carrier/issues/182)
-    - Address[Issue 183](https://github.com/CMPUT301F16T01/Carrier/issues/183)
-    - Address[Issue 184](https://github.com/CMPUT301F16T01/Carrier/issues/184)
+    - Address [Issue 173](https://github.com/CMPUT301F16T01/Carrier/issues/173)
+    - Address [Issue 179](https://github.com/CMPUT301F16T01/Carrier/issues/179)
+    - Address [Issue 182](https://github.com/CMPUT301F16T01/Carrier/issues/182)
+    - Address [Issue 183](https://github.com/CMPUT301F16T01/Carrier/issues/183)
+    - Address [Issue 184](https://github.com/CMPUT301F16T01/Carrier/issues/184)
 
 ### DEC 25 to DEC 31
 * Meeting: Dec 28
