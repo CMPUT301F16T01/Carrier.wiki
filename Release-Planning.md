@@ -2,7 +2,9 @@
 
 [2. Project Timeline Part 5](#project-timeline-part-5)
 
-[3. Additional Information](#additional-information)
+[3. Project Timeline Part 6](#project-timeline-part-6)
+
+[4. Additional Information](#additional-information)
 
 # Project Timeline Part 4
 
@@ -87,13 +89,51 @@ Contingency: We have reading week and a week before project part five as a buffe
 * Meeting: **no meeting**
 * Deadlines: **PROJECT PART 5** (NOV 28, Mon)
 
+# Project Timeline Part 6
+### DEC 04 to DEC 10
+* Meeting: Dec 07
+* Complete the extra user stories that were added but not required.
+* Work to be done:
+    - US 1.10.01 (ratings)
+    - US 1.11.01 (ratings)
+    - Address[Issue 154](https://github.com/CMPUT301F16T01/Carrier/issues/154)
+    - Address[Issue 155](https://github.com/CMPUT301F16T01/Carrier/issues/155)
+    - Address[Issue 171](https://github.com/CMPUT301F16T01/Carrier/issues/171)
+
+### DEC 11 to DEC 17
+* Meeting: Dec 14
+* Update UML to reflect changes to the code.
+* Start addresses enhancements and bugs we have labelled won't fix.
+* Aim to get one enhancement done each a week.
+* To be done this week:
+    - Address[Issue 122](https://github.com/CMPUT301F16T01/Carrier/issues/122)
+    - Address[Issue 59](https://github.com/CMPUT301F16T01/Carrier/issues/59)
+    - Address[Issue 92](https://github.com/CMPUT301F16T01/Carrier/issues/92)
+    - Address[Issue 93](https://github.com/CMPUT301F16T01/Carrier/issues/93)
+    - Address[Issue 105](https://github.com/CMPUT301F16T01/Carrier/issues/105)
+
+### DEC 18 to DEC 24
+* Meeting: Dec 21
+* Update UML to reflect the modified and added code.
+* Continue completing enhancements.
+* To be done this week:
+    - Address[Issue 173](https://github.com/CMPUT301F16T01/Carrier/issues/173)
+    - Address[Issue 179](https://github.com/CMPUT301F16T01/Carrier/issues/179)
+    - Address[Issue 182](https://github.com/CMPUT301F16T01/Carrier/issues/182)
+    - Address[Issue 183](https://github.com/CMPUT301F16T01/Carrier/issues/183)
+    - Address[Issue 184](https://github.com/CMPUT301F16T01/Carrier/issues/184)
+
+### DEC 25 to DEC 31
+* Meeting: Dec 28
+* Update UML
+
 # Additional Information
 
 ### Midterm Schedules for Team Members
 | Week | Mandy | Bennett | Kieter | Mike | Sarah |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 0 | 1 | 1 | 0 | 0 |
-| 2 | 2 | 0 | 0 | 0 | 0 |
+| 2 | 2 | 0 | 0 | 2 | 0 |
 | 3 | 1 | 2 | 2 | 2 | 4 |
 | 4 | 1 | 0 | 1 | 0 | 1 |
 | 5 | 0 | 0 | 0 | 0 | 0 |
