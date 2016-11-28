@@ -126,6 +126,7 @@ Contingency: We have reading week and a week before project part five as a buffe
 ### DEC 25 to DEC 31 Week 12
 * Meeting: Dec 28
 * Update UML
+* Make sure the app looks nice when the phone is rotated.
 
 # Additional Information
 
